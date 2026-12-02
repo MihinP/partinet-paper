@@ -1,0 +1,10 @@
+# Open ModelAngelo output
+open /vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/RMSD_modelbuilding/aldolase/models/aldolase_Topaz_v1.0.1_uniprot_sequence/aldolase_Topaz_v1.0.1_uniprot_sequence.cif
+
+# Open reference PDB
+open 6ALD fromDatabase pdb
+
+# Align and calculate RMSD
+matchmaker #!1 to #2 showAlignment true
+sequence header rmsd save /vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/RMSD_modelbuilding/aldolase/models/aldolase_Topaz_v1.0.1_uniprot_sequence_chimerax/rmsd_aldolase_Topaz
+exit

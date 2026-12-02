@@ -1,0 +1,80 @@
+{
+ "picker": "CryoTransformer",
+ "model": "/vast/scratch/users/perera.m/v2_revisions_partinet/aldolase/modelbuilding/models/CryoTransformer/CryoTransformer.cif",
+ "map": "/vast/scratch/users/perera.m/v2_revisions_partinet/aldolase/modelbuilding/maps/CryoTransformer.mrc",
+ "n_raw_fragments": 4,
+ "raw_fragment_lengths": {
+  "Aa": 341,
+  "Ab": 340,
+  "Ac": 337,
+  "Ad": 338
+ },
+ "fragment_assignment": {
+  "Aa": "A",
+  "Ab": "D",
+  "Ac": "C",
+  "Ad": "B"
+ },
+ "fragment_median_dist": {
+  "Aa": 0.2941943838775619,
+  "Ab": 0.4741287993406838,
+  "Ac": 0.4170687727104812,
+  "Ad": 0.3039232792119589
+ },
+ "n_residue_clashes": 0,
+ "n_residues_merged": 1356,
+ "chain_register": {
+  "A": {
+   "offset": -1,
+   "n_paired": 340,
+   "name_identity": 0.9971
+  },
+  "B": {
+   "offset": -1,
+   "n_paired": 337,
+   "name_identity": 0.997
+  },
+  "C": {
+   "offset": -1,
+   "n_paired": 337,
+   "name_identity": 0.997
+  },
+  "D": {
+   "offset": -1,
+   "n_paired": 340,
+   "name_identity": 0.9971
+  }
+ },
+ "chain_rmsd": {
+  "A": {
+   "pruned": 0.3902014362778848,
+   "all": 0.5541979846195653,
+   "n_pruned": 336,
+   "n_all": 340
+  },
+  "B": {
+   "pruned": 0.3869617720359378,
+   "all": 0.6596000664007144,
+   "n_pruned": 333,
+   "n_all": 337
+  },
+  "C": {
+   "pruned": 0.3768172348165779,
+   "all": 0.6003625103744642,
+   "n_pruned": 333,
+   "n_all": 337
+  },
+  "D": {
+   "pruned": 0.39112299181383464,
+   "all": 0.5436317990341348,
+   "n_pruned": 338,
+   "n_all": 340
+  }
+ },
+ "tetramer_rmsd": {
+  "all": 0.623298591739194,
+  "pruned": 0.42756698435083706,
+  "n_all": 1354,
+  "n_pruned": 1339
+ }
+}

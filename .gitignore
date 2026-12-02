@@ -1,0 +1,15 @@
+# R session files
+.Rhistory
+.RData
+.RDataTmp*
+.Rproj.user/
+Rplots.pdf
+
+# Too large for GitHub (2.1 GB); see analysis/ankyrin1/README.md
+analysis/ankyrin1/data/yolo_box_data_box.csv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*~lock~

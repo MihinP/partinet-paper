@@ -1,0 +1,23 @@
+{
+ "r1": {
+  "orig": "J1185",
+  "mask_import": "J1614",
+  "refine": "J1617",
+  "seed": 1846028205,
+  "threshold": 0.011
+ },
+ "r2": {
+  "orig": "J1188",
+  "mask_import": "J1615",
+  "refine": "J1618",
+  "seed": 999177179,
+  "threshold": 0.0108
+ },
+ "r3": {
+  "orig": "J1193",
+  "mask_import": "J1616",
+  "refine": "J1619",
+  "seed": 546848075,
+  "threshold": 0.011
+ }
+}

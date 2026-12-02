@@ -1,0 +1,941 @@
+job,workspaces,type,status,title,size_GB
+J1,W1,import_micrographs,building,New Job J1,0.0
+J2,W1,topaz_extract,building,New Job J2,0.0
+J5,W1,topaz_extract,completed,New Job J5,0.0
+J6,W1,extract_micrographs_multi,completed,New Job J6,0.0
+J7,W1,class_2D_new,completed,New Job J7,0.0
+J8,W1,select_2D,completed,New Job J8,0.0
+J9,W1,class_2D_new,building,New Job J9,0.0
+J10,W1,class_2D_new,building,New Job J10,0.0
+J11,W1,homo_abinit,completed,New Job J11,0.0
+J12,W1,topaz_extract,building,New Job J12,0.0
+J13,W1,remove_duplicate_particles,killed,New Job J13,0.0
+J14,W1,homo_refine_new,completed,New Job J14,0.0
+J15,W1,extract_micrographs_multi,building,New Job J15,0.0
+J16,W1,class_2D_new,building,New Job J16,0.0
+J17,W1,homo_abinit,completed,New Job J17,0.0
+J18,W1,extract_micrographs_cpu_parallel,completed,New Job J18,0.0
+J19,W1,class_2D_new,completed,New Job J19,0.0
+J20,W1,homo_refine_new,completed,New Job J20,0.0
+J21,W1,select_2D,completed,New Job J21,0.0
+J22,W1,homo_abinit,completed,New Job J22,0.0
+J23,W1,homo_refine_new,completed,New Job J23,0.0
+J24,W1,deep_picker_inference,building,New Job J24,0.0
+J25,W1,import_particles,building,New Job J25,0.0
+J26,W1,extract_micrographs_cpu_parallel,completed,New Job J26,0.0
+J27,W1,class_2D_new,completed,New Job J27,0.0
+J28,W1,select_2D,killed,New Job J28,0.0
+J29,W1,homo_abinit,building,New Job J29,0.0
+J30,W1,import_micrographs,building,New Job J30,0.0
+J31,W1,import_micrographs,completed,New Job J31,0.0
+J32,W1,import_particles,failed,New Job J32,0.0
+J33,W1,import_particles,completed,New Job J33,0.01
+J34,W1,extract_micrographs_cpu_parallel,completed,New Job J34,4.41
+J35,W1,class_2D_new,completed,New Job J35,0.05
+J36,W1,select_2D,completed,New Job J36,0.02
+J37,W1,homo_abinit,completed,New Job J37,0.05
+J38,W1,homo_refine_new,completed,New Job J38,0.09
+J39,W1,import_particles,building,New Job J39,0.0
+J40,W1,extract_micrographs_cpu_parallel,failed,New Job J40,0.0
+J41,W1,class_2D_new,failed,New Job J41,0.0
+J42,W1,select_2D,building,New Job J42,0.0
+J43,W1,homo_abinit,building,New Job J43,0.0
+J44,W1,homo_refine_new,building,New Job J44,0.0
+J45,W1,import_micrographs,building,New Job J45,0.0
+J46,W1,import_micrographs,completed,New Job J46,0.0
+J47,W1,topaz_extract,building,New Job J47,0.0
+J48,W1,topaz_extract,completed,New Job J48,0.1
+J49,W1,extract_micrographs_cpu_parallel,building,New Job J49,0.0
+J50,W1,extract_micrographs_cpu_parallel,building,New Job J50,0.0
+J51,W1,class_2D_new,building,New Job J51,0.0
+J52,W1,reassign_particles_mics,completed,New Job J52,0.0
+J53,W1,extract_micrographs_cpu_parallel,completed,New Job J53,1.88
+J54,W1,class_2D_new,completed,New Job J54,0.03
+J55,W1,remove_duplicate_particles,completed,New Job J55,0.0
+J56,W1,class_2D_new,completed,New Job J56,0.0
+J57,W1,remove_duplicate_particles,completed,New Job J57,0.0
+J58,W1,topaz_extract,failed,New Job J58,0.0
+J59,W1,topaz_extract,completed,New Job J59,0.38
+J60,W1,topaz_extract,failed,New Job J60,0.0
+J61,W1,reassign_particles_mics,completed,New Job J61,0.01
+J62,W1,extract_micrographs_cpu_parallel,building,New Job J62,0.0
+J63,W1,class_2D_new,completed,New Job J63,0.05
+J64,W1,select_2D,completed,New Job J64,0.01
+J65,W1,homo_abinit,completed,New Job J65,0.02
+J66,W1,homo_refine_new,completed,New Job J66,0.08
+J67,W1,select_2D,completed,New Job J67,0.02
+J68,W1,homo_abinit,completed,New Job J68,0.03
+J69,W1,homo_refine_new,completed,New Job J69,0.08
+J70,W1,topaz_train,building,New Job J70,0.0
+J71,W1,topaz_train,building,New Job J71,0.0
+J72,W1,import_micrographs,building,New Job J72,0.0
+J73,W1,import_micrographs,completed,New Job J73,0.0
+J74,W1,import_particles,completed,New Job J74,0.0
+J75,W1,topaz_train,failed,New Job J75,0.0
+J76,W1,topaz_extract,building,New Job J76,0.0
+J77,W1,exposure_sets,completed,New Job J77,0.0
+J78,W1,topaz_train,completed,New Job J78,0.0
+J79,W1,topaz_train,building,New Job J79,0.0
+J80,W1,import_result_group,building,New Job J80,0.0
+J81,W1,topaz_cross_validation,building,New Job J81,0.0
+J82,W1,import_particles,failed,New Job J82,0.0
+J83,W1,extract_micrographs_cpu_parallel,building,New Job J83,0.0
+J84,W1,class_2D_new,building,New Job J84,0.0
+J85,W1,select_2D,building,New Job J85,0.0
+J86,W1,homo_abinit,building,New Job J86,0.0
+J87,W1,homo_refine_new,building,New Job J87,0.0
+J88,W1,import_particles,completed,New Job J88,0.01
+J89,W1,extract_micrographs_cpu_parallel,building,New Job J89,0.0
+J90,W1,class_2D_new,completed,New Job J90,0.05
+J91,W1,select_2D,completed,New Job J91,0.03
+J92,W1,homo_abinit,completed,New Job J92,0.03
+J93,W1,homo_refine_new,completed,New Job J93,0.08
+J94,W2,import_micrographs,building,New Job J94,0.0
+J95,W2,import_micrographs,building,New Job J95,0.0
+J98,W2,import_particles,completed,New Job J98,0.01
+J99,W2,extract_micrographs_cpu_parallel,completed,New Job J99,4.69
+J100,W2,class_2D_new,completed,New Job J100,0.05
+J101,W2,select_2D,completed,New Job J101,0.02
+J102,W2,homo_abinit,completed,New Job J102,0.04
+J103,W2,homo_refine_new,completed,New Job J103,0.12
+J104,W2,import_micrographs,completed,New Job J104,0.0
+J105,W2,topaz_extract,completed,New Job J105,0.3
+J106,W2,reassign_particles_mics,completed,New Job J106,0.01
+J107,W2,extract_micrographs_cpu_parallel,completed,New Job J107,5.35
+J108,W2,class_2D_new,completed,New Job J108,0.05
+J109,W2,select_2D,completed,New Job J109,0.02
+J110,W2,homo_abinit,completed,New Job J110,0.03
+J111,W2,homo_refine_new,completed,New Job J111,0.11
+J112,W2,import_particles,completed,New Job J112,0.06
+J113,W2,extract_micrographs_cpu_parallel,building,New Job J113,0.0
+J114,W2,class_2D_new,completed,New Job J114,0.17
+J115,W2,select_2D,completed,New Job J115,0.12
+J116,W2,homo_abinit,completed,New Job J116,0.04
+J117,W2,homo_refine_new,completed,New Job J117,0.12
+J118,W3,import_micrographs,completed,New Job J118,0.0
+J121,W3,import_particles,completed,New Job J121,0.01
+J122,W3,extract_micrographs_cpu_parallel,completed,New Job J122,12.96
+J123,W3,class_2D_new,completed,New Job J123,0.04
+J124,W3,select_2D,completed,New Job J124,0.02
+J125,W3,homo_abinit,completed,New Job J125,0.03
+J126,W3,homo_refine_new,completed,New Job J126,1.0
+J127,W3,topaz_extract,completed,New Job J127,0.28
+J128,W3,reassign_particles_mics,completed,New Job J128,0.0
+J129,W3,extract_micrographs_cpu_parallel,completed,New Job J129,5.92
+J130,W3,class_2D_new,completed,New Job J130,0.03
+J131,W3,select_2D,completed,New Job J131,0.01
+J132,W3,homo_abinit,completed,New Job J132,0.01
+J133,W3,homo_refine_new,completed,New Job J133,0.99
+J134,W3,import_particles,completed,New Job J134,0.05
+J135,W3,extract_micrographs_cpu_parallel,building,New Job J135,0.0
+J136,W3,class_2D_new,completed,New Job J136,0.11
+J137,W3,select_2D,completed,New Job J137,0.08
+J138,W3,homo_abinit,completed,New Job J138,0.05
+J139,W3,homo_refine_new,completed,New Job J139,1.02
+J142,W4,import_particles,completed,New Job J142,0.0
+J143,W4,extract_micrographs_cpu_parallel,completed,New Job J143,2.5
+J144,W4,class_2D_new,completed,New Job J144,0.03
+J145,W4,select_2D,completed,New Job J145,0.01
+J146,W4,homo_abinit,completed,New Job J146,0.01
+J147,W4,homo_refine_new,completed,New Job J147,0.18
+J148,W3,import_micrographs,building,New Job J148,0.0
+J149,W4,import_micrographs,completed,New Job J149,0.0
+J150,W4,topaz_extract,completed,New Job J150,0.28
+J151,W4,reassign_particles_mics,completed,New Job J151,0.0
+J152,W4,extract_micrographs_cpu_parallel,completed,New Job J152,3.81
+J153,W4,class_2D_new,completed,New Job J153,0.03
+J154,W4,select_2D,completed,New Job J154,0.01
+J155,W4,homo_abinit,completed,New Job J155,0.01
+J156,W4,homo_refine_new,completed,New Job J156,0.18
+J157,W4,import_particles,completed,New Job J157,0.06
+J158,W4,extract_micrographs_cpu_parallel,building,New Job J158,0.0
+J159,W4,class_2D_new,completed,New Job J159,0.17
+J160,W4,select_2D,completed,New Job J160,0.12
+J161,W4,homo_abinit,completed,New Job J161,0.02
+J162,W4,homo_refine_new,completed,New Job J162,0.19
+J163,W5,import_micrographs,completed,New Job J163,0.0
+J164,W5,patch_ctf_estimation_multi,completed,New Job J164,0.0
+J167,W5,particle_sets,building,New Job J167,0.0
+J168,W5,import_particles,completed,New Job J168,0.0
+J169,W5,extract_micrographs_cpu_parallel,completed,New Job J169,2.73
+J170,W5,class_2D_new,building,New Job J170,0.0
+J171,W5,select_2D,building,New Job J171,0.0
+J172,W5,homo_abinit,building,New Job J172,0.0
+J173,W5,homo_refine_new,building,New Job J173,0.0
+J174,W5,import_particles,completed,New Job J174,0.0
+J175,W5,extract_micrographs_cpu_parallel,completed,New Job J175,1.52
+J176,W5,class_2D_new,completed,New Job J176,0.0
+J177,W5,select_2D,completed,New Job J177,0.0
+J178,W5,homo_abinit,completed,New Job J178,0.0
+J179,W5,homo_refine_new,building,New Job J179,0.0
+J180,W5,particle_sets,building,New Job J180,0.0
+J181,W5,particle_sets,building,New Job J181,0.0
+J182,W5,remove_duplicate_particles,completed,New Job J182,0.0
+J183,W5,exposure_sets,building,New Job J183,0.0
+J184,W5,topaz_extract,killed,New Job J184,0.0
+J185,W5,reassign_particles_mics,building,New Job J185,0.0
+J186,W5,extract_micrographs_cpu_parallel,building,New Job J186,0.0
+J187,W5,class_2D_new,building,New Job J187,0.0
+J188,W5,select_2D,building,New Job J188,0.0
+J189,W5,homo_abinit,building,New Job J189,0.0
+J190,W5,homo_refine_new,building,New Job J190,0.0
+J193,W5,import_micrographs,completed,New Job J193,0.0
+J194,W5,topaz_extract,completed,New Job J194,0.16
+J195,W5,reassign_particles_mics,completed,New Job J195,0.0
+J196,W5,extract_micrographs_cpu_parallel,completed,New Job J196,3.97
+J197,W5,class_2D_new,completed,New Job J197,0.01
+J198,W5,select_2D,completed,New Job J198,0.01
+J199,W5,homo_abinit,building,New Job J199,0.0
+J200,W5,homo_refine_new,building,New Job J200,0.0
+J201,W5,import_micrographs,completed,New Job J201,0.0
+J202,W5,topaz_extract,completed,New Job J202,0.13
+J203,W5,reassign_particles_mics,completed,New Job J203,0.0
+J204,W5,extract_micrographs_cpu_parallel,completed,New Job J204,3.09
+J205,W5,class_2D_new,completed,New Job J205,0.01
+J206,W5,select_2D,completed,New Job J206,0.01
+J207,W5,homo_abinit,building,New Job J207,0.0
+J208,W5,homo_refine_new,building,New Job J208,0.0
+J209,W5,class_2D_new,completed,New Job J209,0.01
+J210,W5,class_2D_new,completed,New Job J210,0.01
+J211,W5,select_2D,completed,New Job J211,0.01
+J212,W5,select_2D,completed,New Job J212,0.0
+J213,W5,import_particles,completed,New Job J213,0.04
+J214,W5,extract_micrographs_cpu_parallel,building,New Job J214,0.0
+J215,W5,class_2D_new,completed,New Job J215,0.1
+J216,W5,select_2D,killed,New Job J216,0.0
+J217,W5,homo_abinit,killed,New Job J217,0.0
+J218,W5,homo_refine_new,building,New Job J218,0.0
+J219,W5,import_particles,completed,New Job J219,0.04
+J220,W5,extract_micrographs_cpu_parallel,building,New Job J220,0.0
+J221,W5,class_2D_new,completed,New Job J221,0.09
+J222,W5,select_2D,completed,New Job J222,0.06
+J223,W5,homo_abinit,building,New Job J223,0.0
+J224,W5,homo_refine_new,building,New Job J224,0.0
+J225,W5,homo_abinit,completed,New Job J225,0.02
+J226,W5,homo_abinit,completed,New Job J226,0.02
+J227,W5,homo_refine_new,completed,New Job J227,2.8
+J228,W5,remove_duplicate_particles,completed,New Job J228,0.01
+J229,W5,remove_duplicate_particles,completed,New Job J229,0.01
+J230,W5,homo_refine_new,completed,New Job J230,5.46
+J231,W5,homo_abinit,completed,New Job J231,0.03
+J232,W5,remove_duplicate_particles,completed,New Job J232,0.13
+J233,W5,homo_refine_new,failed,New Job J233,0.0
+J234,W6,import_micrographs,building,New Job J234,0.0
+J237,W6,import_micrographs,completed,New Job J237,0.0
+J238,W6,import_particles,completed,New Job J238,0.01
+J239,W6,extract_micrographs_cpu_parallel,completed,New Job J239,5.51
+J240,W6,class_2D_new,completed,New Job J240,0.04
+J241,W6,select_2D,completed,New Job J241,0.02
+J242,W6,homo_abinit,completed,New Job J242,0.03
+J243,W6,homo_refine_new,completed,New Job J243,0.2
+J244,W6,topaz_extract,completed,New Job J244,0.36
+J245,W6,reassign_particles_mics,completed,New Job J245,0.01
+J246,W6,extract_micrographs_cpu_parallel,completed,New Job J246,5.66
+J247,W6,class_2D_new,completed,New Job J247,0.05
+J248,W6,select_2D,completed,New Job J248,0.02
+J249,W6,homo_abinit,completed,New Job J249,0.03
+J250,W6,homo_refine_new,completed,New Job J250,0.2
+J251,W6,import_particles,completed,New Job J251,0.14
+J252,W6,extract_micrographs_cpu_parallel,building,New Job J252,0.0
+J253,W6,class_2D_new,completed,New Job J253,0.26
+J254,W6,select_2D,completed,New Job J254,0.19
+J255,W6,homo_abinit,completed,New Job J255,0.04
+J256,W6,homo_refine_new,completed,New Job J256,0.2
+J259,W7,import_micrographs,completed,New Job J259,0.0
+J260,W7,topaz_extract,building,New Job J260,0.0
+J261,W7,import_particles,completed,New Job J261,0.02
+J262,W7,extract_micrographs_cpu_parallel,completed,New Job J262,51.7
+J263,W7,class_2D_new,completed,New Job J263,0.06
+J264,W7,select_2D,completed,New Job J264,0.04
+J265,W7,homo_abinit,completed,New Job J265,0.03
+J266,W7,homo_refine_new,completed,New Job J266,1.94
+J267,W7,topaz_extract,completed,New Job J267,0.49
+J268,W7,reassign_particles_mics,completed,New Job J268,0.01
+J269,W7,extract_micrographs_cpu_parallel,completed,New Job J269,49.02
+J270,W7,class_2D_new,completed,New Job J270,0.06
+J271,W7,select_2D,completed,New Job J271,0.04
+J272,W7,homo_abinit,completed,New Job J272,0.02
+J273,W7,homo_refine_new,completed,New Job J273,1.93
+J274,W7,import_particles,completed,New Job J274,0.11
+J275,W7,extract_micrographs_cpu_parallel,building,New Job J275,0.0
+J276,W7,class_2D_new,completed,New Job J276,0.26
+J277,W7,select_2D,completed,New Job J277,0.19
+J278,W7,homo_abinit,completed,New Job J278,0.02
+J279,W7,homo_refine_new,completed,New Job J279,1.93
+J280,W1,import_particles,completed,New Job J280,0.03
+J281,W1,extract_micrographs_cpu_parallel,building,New Job J281,0.0
+J282,W1,class_2D_new,completed,New Job J282,0.1
+J283,W1,select_2D,completed,New Job J283,0.04
+J284,W1,homo_abinit,completed,New Job J284,0.02
+J285,W1,homo_refine_new,completed,New Job J285,0.07
+J291,W2,import_particles,completed,New Job J291,0.11
+J292,W2,extract_micrographs_cpu_parallel,building,New Job J292,0.0
+J293,W2,class_2D_new,building,New Job J293,0.0
+J294,W2,select_2D,building,New Job J294,0.0
+J295,W2,homo_abinit,building,New Job J295,0.0
+J296,W2,homo_refine_new,building,New Job J296,0.0
+J297,W3,import_particles,completed,New Job J297,0.12
+J298,W3,extract_micrographs_cpu_parallel,building,New Job J298,0.0
+J299,W3,class_2D_new,building,New Job J299,0.0
+J300,W3,select_2D,building,New Job J300,0.0
+J301,W3,homo_abinit,building,New Job J301,0.0
+J302,W3,homo_refine_new,building,New Job J302,0.0
+J303,W4,import_particles,completed,New Job J303,0.1
+J304,W4,extract_micrographs_cpu_parallel,building,New Job J304,0.0
+J305,W4,class_2D_new,building,New Job J305,0.0
+J306,W4,select_2D,building,New Job J306,0.0
+J307,W4,homo_abinit,building,New Job J307,0.0
+J308,W4,homo_refine_new,building,New Job J308,0.0
+J309,W1,import_particles,completed,New Job J309,0.01
+J310,W1,extract_micrographs_cpu_parallel,completed,New Job J310,3.96
+J311,W1,class_2D_new,completed,New Job J311,0.04
+J312,W1,select_2D,completed,New Job J312,0.02
+J313,W1,homo_abinit,completed,New Job J313,0.04
+J314,W1,homo_refine_new,completed,New Job J314,0.09
+J315,W2,import_particles,completed,New Job J315,0.01
+J316,W2,extract_micrographs_cpu_parallel,completed,New Job J316,5.85
+J317,W2,class_2D_new,completed,New Job J317,0.05
+J318,W2,select_2D,completed,New Job J318,0.03
+J319,W2,homo_abinit,completed,New Job J319,0.04
+J320,W2,homo_refine_new,completed,New Job J320,0.12
+J321,W3,import_particles,completed,New Job J321,0.02
+J322,W3,extract_micrographs_cpu_parallel,completed,New Job J322,41.38
+J323,W3,class_2D_new,completed,New Job J323,0.07
+J324,W3,select_2D,completed,New Job J324,0.04
+J325,W3,homo_abinit,completed,New Job J325,0.06
+J326,W3,homo_refine_new,completed,New Job J326,1.02
+J327,W4,import_particles,completed,New Job J327,0.01
+J328,W4,extract_micrographs_cpu_parallel,completed,New Job J328,9.19
+J329,W4,class_2D_new,completed,New Job J329,0.05
+J330,W4,select_2D,completed,New Job J330,0.03
+J331,W4,homo_abinit,completed,New Job J331,0.02
+J332,W4,homo_refine_new,completed,New Job J332,0.19
+J333,W6,import_particles,completed,New Job J333,0.04
+J334,W6,extract_micrographs_cpu_parallel,completed,New Job J334,17.92
+J335,W6,class_2D_new,completed,New Job J335,0.1
+J336,W6,select_2D,completed,New Job J336,0.06
+J337,W6,homo_abinit,completed,New Job J337,0.05
+J338,W6,homo_refine_new,completed,New Job J338,0.21
+J339,W7,import_particles,completed,New Job J339,0.02
+J340,W7,extract_micrographs_cpu_parallel,completed,New Job J340,75.33
+J341,W7,class_2D_new,completed,New Job J341,0.08
+J342,W7,select_2D,completed,New Job J342,0.05
+J343,W7,homo_abinit,completed,New Job J343,0.05
+J344,W7,homo_refine_new,completed,New Job J344,1.96
+J345,W1,homo_refine_new,completed,New Job J345,0.09
+J348,W5,import_particles,completed,New Job J348,0.01
+J349,W5,extract_micrographs_cpu_parallel,completed,New Job J349,20.63
+J350,W5,class_2D_new,completed,New Job J350,0.03
+J351,W5,select_2D,completed,New Job J351,0.02
+J352,W5,homo_abinit,completed,New Job J352,0.03
+J353,W5,homo_refine_new,completed,New Job J353,3.69
+J354,W5,import_particles,completed,New Job J354,0.01
+J355,W5,extract_micrographs_cpu_parallel,completed,New Job J355,25.44
+J356,W5,class_2D_new,completed,New Job J356,0.04
+J357,W5,select_2D,building,New Job J357,0.0
+J358,W5,homo_abinit,building,New Job J358,0.0
+J359,W5,homo_refine_new,building,New Job J359,0.0
+J360,W5,select_2D,completed,New Job J360,0.03
+J361,W5,remove_duplicate_particles,building,New Job J361,0.0
+J362,W5,orientation_diagnostics,building,New Job J362,0.0
+J363,W5,curate_exposures_v2,completed,New Job J363,0.0
+J364,W7,curate_exposures_v2,building,New Job J364,0.0
+J365,W5,rebalance_3D,building,New Job J365,0.0
+J366,W5,curate_exposures_v2,killed,New Job J366,0.01
+J367,W5,curate_exposures_v2,killed,New Job J367,0.01
+J368,W1,curate_exposures_v2,killed,New Job J368,0.01
+J369,W5,homo_refine_new,completed,New Job J369,5.47
+J370,W6,curate_exposures_v2,completed,New Job J370,0.0
+J371,W4,curate_exposures_v2,killed,New Job J371,0.01
+J372,W1,import_micrographs,completed,New Job J372,0.0
+J373,W4,curate_exposures_v2,completed,New Job J373,0.0
+J374,W1,import_particles,completed,cryosegnet 10017 import,0.0
+J375,W1,extract_micrographs_cpu_parallel,completed,cryosegnet 10017 extract,0.99
+J376,W1,class_2D_new,completed,cryosegnet 10017 2D,0.01
+J377,W1,select_2D,completed,cryosegnet 10017 select 2D,0.01
+J378,W1,homo_abinit,completed,cryosegnet 10017 abinit,0.01
+J379,W1,homo_refine_new,completed,cryosegnet 10017 refine,0.13
+J380,W2,import_particles,completed,cryosegnet 10081 import,0.01
+J381,W2,extract_micrographs_cpu_parallel,completed,cryosegnet 10081 extract,6.04
+J382,W2,class_2D_new,completed,cryosegnet 10081 2D,0.03
+J383,W2,select_2D,completed,cryosegnet 10081 select 2D,0.02
+J384,W2,homo_abinit,completed,cryosegnet 10081 abinit,0.04
+J385,W2,homo_refine_new,completed,cryosegnet 10081 refine,0.37
+J386,W3,import_particles,completed,cryosegnet 10093 import,0.01
+J387,W3,extract_micrographs_cpu_parallel,completed,cryosegnet 10093 extract,20.15
+J388,W3,class_2D_new,completed,cryosegnet 10093 2D,0.03
+J389,W3,select_2D,completed,cryosegnet 10093 select 2D,0.02
+J390,W3,homo_abinit,completed,cryosegnet 10093 abinit,0.03
+J391,W3,homo_refine_new,completed,cryosegnet 10093 refine,3.58
+J392,W4,import_particles,completed,cryosegnet 10345 import,0.0
+J393,W4,extract_micrographs_cpu_parallel,completed,cryosegnet 10345 extract,3.9
+J394,W4,class_2D_new,completed,cryosegnet 10345 2D,0.01
+J395,W4,select_2D,completed,cryosegnet 10345 select 2D,0.01
+J396,W4,homo_abinit,completed,cryosegnet 10345 abinit,0.01
+J397,W4,homo_refine_new,completed,cryosegnet 10345 refine,0.49
+J398,W6,import_particles,completed,cryosegnet 10532 import,0.01
+J399,W6,extract_micrographs_cpu_parallel,completed,cryosegnet 10532 extract,5.23
+J400,W6,class_2D_new,completed,cryosegnet 10532 2D,0.02
+J401,W6,select_2D,completed,cryosegnet 10532 select 2D,0.02
+J402,W6,homo_abinit,completed,cryosegnet 10532 abinit,0.02
+J403,W6,homo_refine_new,completed,cryosegnet 10532 refine,0.65
+J404,W7,import_particles,completed,cryosegnet 11056 import,0.01
+J405,W7,extract_micrographs_cpu_parallel,completed,cryosegnet 11056 extract,46.89
+J406,W7,class_2D_new,completed,cryosegnet 11056 2D,0.04
+J407,W7,select_2D,completed,cryosegnet 11056 select 2D,0.03
+J408,W7,homo_abinit,completed,cryosegnet 11056 abinit,0.04
+J409,W7,homo_refine_new,completed,cryosegnet 11056 refine,10.31
+J410,W5,import_particles,completed,cryosegnet 10389A import,0.0
+J411,W5,extract_micrographs_cpu_parallel,completed,cryosegnet 10389A extract,4.48
+J412,W5,class_2D_new,completed,cryosegnet 10389A 2D,0.01
+J413,W5,select_2D,completed,cryosegnet 10389A select 2D,0.01
+J414,W5,import_particles,completed,cryosegnet 10389B import,0.0
+J415,W5,extract_micrographs_cpu_parallel,completed,cryosegnet 10389B extract,3.37
+J416,W5,class_2D_new,completed,cryosegnet 10389B 2D,0.01
+J417,W5,select_2D,completed,cryosegnet 10389B select 2D,0.01
+J418,W5,homo_abinit,completed,cryosegnet 10389 abinit,0.02
+J419,W5,homo_refine_new,completed,cryosegnet 10389 refine,4.57
+J420,W1,import_particles,completed,cryotransformer 10017 import,0.01
+J421,W1,extract_micrographs_cpu_parallel,completed,cryotransformer 10017 extract,2.82
+J422,W1,class_2D_new,completed,cryotransformer 10017 2D,0.02
+J423,W1,select_2D,completed,cryotransformer 10017 select 2D,0.02
+J424,W1,homo_abinit,completed,cryotransformer 10017 abinit,0.03
+J425,W1,homo_refine_new,completed,cryotransformer 10017 refine,0.2
+J426,W2,import_particles,completed,cryotransformer 10081 import,0.01
+J427,W2,extract_micrographs_cpu_parallel,completed,cryotransformer 10081 extract,7.75
+J428,W2,class_2D_new,completed,cryotransformer 10081 2D,0.04
+J429,W2,select_2D,completed,cryotransformer 10081 select 2D,0.03
+J430,W2,homo_abinit,completed,cryotransformer 10081 abinit,0.04
+J431,W2,homo_refine_new,completed,cryotransformer 10081 refine,0.37
+J432,W3,import_particles,completed,cryotransformer 10093 import,0.02
+J433,W3,extract_micrographs_cpu_parallel,completed,cryotransformer 10093 extract,50.28
+J434,W3,class_2D_new,completed,cryotransformer 10093 2D,0.07
+J435,W3,select_2D,completed,cryotransformer 10093 select 2D,0.05
+J436,W3,homo_abinit,completed,cryotransformer 10093 abinit,0.05
+J437,W3,homo_refine_new,completed,cryotransformer 10093 refine,4.46
+J438,W4,import_particles,completed,cryotransformer 10345 import,0.02
+J439,W4,extract_micrographs_cpu_parallel,completed,cryotransformer 10345 extract,13.11
+J440,W4,class_2D_new,completed,cryotransformer 10345 2D,0.05
+J441,W4,select_2D,completed,cryotransformer 10345 select 2D,0.04
+J442,W4,homo_abinit,completed,cryotransformer 10345 abinit,0.02
+J443,W4,homo_refine_new,completed,cryotransformer 10345 refine,0.5
+J444,W6,import_particles,completed,cryotransformer 10532 import,0.03
+J445,W6,extract_micrographs_cpu_parallel,completed,cryotransformer 10532 extract,17.17
+J446,W6,class_2D_new,completed,cryotransformer 10532 2D,0.08
+J447,W6,select_2D,completed,cryotransformer 10532 select 2D,0.06
+J448,W6,homo_abinit,completed,cryotransformer 10532 abinit,0.04
+J449,W6,homo_refine_new,completed,cryotransformer 10532 refine,0.85
+J450,W7,import_particles,completed,cryotransformer 11056 import,0.02
+J451,W7,extract_micrographs_cpu_parallel,completed,cryotransformer 11056 extract,74.37
+J452,W7,class_2D_new,completed,cryotransformer 11056 2D,0.06
+J453,W7,select_2D,completed,cryotransformer 11056 select 2D,0.05
+J454,W7,homo_abinit,completed,cryotransformer 11056 abinit,0.04
+J455,W7,homo_refine_new,completed,cryotransformer 11056 refine,10.31
+J456,W5,import_particles,completed,cryotransformer 10389A import,0.01
+J457,W5,extract_micrographs_cpu_parallel,completed,cryotransformer 10389A extract,11.6
+J458,W5,class_2D_new,completed,cryotransformer 10389A 2D,0.02
+J459,W5,select_2D,completed,cryotransformer 10389A select 2D,0.01
+J460,W5,import_particles,completed,cryotransformer 10389B import,0.01
+J461,W5,extract_micrographs_cpu_parallel,completed,cryotransformer 10389B extract,10.35
+J462,W5,class_2D_new,completed,cryotransformer 10389B 2D,0.02
+J463,W5,select_2D,completed,cryotransformer 10389B select 2D,0.01
+J464,W5,homo_abinit,completed,cryotransformer 10389 abinit,0.03
+J465,W5,homo_refine_new,completed,cryotransformer 10389 refine,4.58
+J466,W1,remove_duplicate_particles,completed,New Job J466,0.0
+J467,W1,remove_duplicate_particles,building,New Job J467,0.0
+J468,W1,remove_duplicate_particles,completed,New Job J468,0.0
+J469,W1,remove_duplicate_particles,completed,New Job J469,0.0
+J470,W1,homo_abinit,completed,New Job J470,0.08
+J471,W1,hetero_refine,completed,New Job J471,0.11
+J472,W1,homo_refine_new,completed,J471 Class 0,0.28
+J473,W1,homo_refine_new,completed,J471 Class 1,0.12
+J474,W1,extract_micrographs_cpu_parallel,building,New Job J474,0.0
+J475,W1,class_2D_new,killed,New Job J475,0.0
+J476,W1,select_2D,building,New Job J476,0.0
+J477,W1,reslog,completed,New Job J477,0.0
+J478,W1,reslog,completed,New Job J478,0.0
+J479,W1,homo_abinit,completed,multiclass topaz 10017 abinit K2,0.05
+J480,W1,hetero_refine,completed,multiclass topaz 10017 hetero K2,0.08
+J481,W1,homo_refine_new,completed,multiclass topaz 10017 refine class 0,0.19
+J482,W1,homo_refine_new,completed,multiclass topaz 10017 refine class 1,0.18
+J483,W1,reslog,completed,reslog topaz 10017 2D route J66,0.0
+J484,W1,homo_abinit,completed,multiclass partinet 10017 abinit K2,0.08
+J485,W1,hetero_refine,completed,multiclass partinet 10017 hetero K2,0.1
+J486,W1,homo_refine_new,completed,multiclass partinet 10017 refine class 0,0.21
+J487,W1,homo_refine_new,completed,multiclass partinet 10017 refine class 1,0.18
+J488,W1,reslog,completed,reslog partinet 10017 2D route J345,0.0
+J489,W1,homo_abinit,completed,multiclass cryosegnet 10017 abinit K2,0.04
+J490,W1,hetero_refine,completed,multiclass cryosegnet 10017 hetero K2,0.07
+J491,W1,homo_refine_new,completed,multiclass cryosegnet 10017 refine class 0,0.18
+J492,W1,homo_refine_new,completed,multiclass cryosegnet 10017 refine class 1,0.18
+J493,W1,reslog,completed,reslog cryosegnet 10017 2D route J379,0.0
+J494,W1,homo_abinit,completed,multiclass cryotransformer 10017 abinit K2,0.06
+J495,W1,hetero_refine,completed,multiclass cryotransformer 10017 hetero K2,0.09
+J496,W1,homo_refine_new,completed,multiclass cryotransformer 10017 refine class 0,0.19
+J497,W1,homo_refine_new,completed,multiclass cryotransformer 10017 refine class 1,0.19
+J498,W1,reslog,completed,reslog cryotransformer 10017 2D route J425,0.0
+J499,W2,homo_abinit,completed,multiclass cryolo 10081 abinit K2,0.05
+J500,W2,hetero_refine,completed,multiclass cryolo 10081 hetero K2,0.1
+J501,W2,homo_refine_new,completed,multiclass cryolo 10081 refine class 0,0.26
+J502,W2,homo_refine_new,completed,multiclass cryolo 10081 refine class 1,0.37
+J503,W2,reslog,completed,reslog cryolo 10081 2D route J103,0.0
+J504,W2,homo_abinit,completed,multiclass topaz 10081 abinit K2,0.05
+J505,W2,hetero_refine,completed,multiclass topaz 10081 hetero K2,0.11
+J506,W2,homo_refine_new,completed,multiclass topaz 10081 refine class 0,0.37
+J507,W2,homo_refine_new,completed,multiclass topaz 10081 refine class 1,0.26
+J508,W2,reslog,completed,reslog topaz 10081 2D route J111,0.0
+J509,W2,homo_abinit,completed,multiclass partinet 10081 abinit K2,0.06
+J510,W2,hetero_refine,completed,multiclass partinet 10081 hetero K2,0.11
+J511,W2,homo_refine_new,completed,multiclass partinet 10081 refine class 0,0.37
+J512,W2,homo_refine_new,completed,multiclass partinet 10081 refine class 1,0.26
+J513,W2,reslog,completed,reslog partinet 10081 2D route J320,0.0
+J514,W2,homo_abinit,completed,multiclass cryosegnet 10081 abinit K2,0.06
+J515,W2,hetero_refine,completed,multiclass cryosegnet 10081 hetero K2,0.11
+J516,W2,homo_refine_new,completed,multiclass cryosegnet 10081 refine class 0,0.46
+J517,W2,homo_refine_new,completed,multiclass cryosegnet 10081 refine class 1,0.26
+J518,W2,reslog,completed,reslog cryosegnet 10081 2D route J385,0.0
+J519,W2,homo_abinit,completed,multiclass cryotransformer 10081 abinit K2,0.07
+J520,W2,hetero_refine,completed,multiclass cryotransformer 10081 hetero K2,0.13
+J521,W2,homo_refine_new,completed,multiclass cryotransformer 10081 refine class 0,0.39
+J522,W2,homo_refine_new,completed,multiclass cryotransformer 10081 refine class 1,0.34
+J523,W2,reslog,completed,reslog cryotransformer 10081 2D route J431,0.0
+J524,W3,homo_abinit,completed,multiclass cryolo 10093 abinit K2,0.14
+J525,W3,hetero_refine,completed,multiclass cryolo 10093 hetero K2,0.09
+J526,W3,homo_refine_new,completed,multiclass cryolo 10093 refine class 0,2.71
+J527,W3,homo_refine_new,completed,multiclass cryolo 10093 refine class 1,3.56
+J528,W3,reslog,completed,reslog cryolo 10093 2D route J126,0.0
+J529,W3,homo_abinit,completed,multiclass topaz 10093 abinit K2,0.12
+J530,W3,hetero_refine,completed,multiclass topaz 10093 hetero K2,0.07
+J531,W3,homo_refine_new,completed,multiclass topaz 10093 refine class 0,2.7
+J532,W3,homo_refine_new,completed,multiclass topaz 10093 refine class 1,1.84
+J533,W3,reslog,completed,reslog topaz 10093 2D route J133,0.0
+J534,W3,homo_abinit,completed,multiclass partinet 10093 abinit K2,0.2
+J535,W3,hetero_refine,completed,multiclass partinet 10093 hetero K2,0.15
+J536,W3,homo_refine_new,completed,multiclass partinet 10093 refine class 0,3.6
+J537,W3,homo_refine_new,completed,multiclass partinet 10093 refine class 1,2.74
+J538,W3,reslog,completed,reslog partinet 10093 2D route J326,0.0
+J539,W3,homo_abinit,completed,multiclass cryosegnet 10093 abinit K2,0.15
+J540,W3,hetero_refine,completed,multiclass cryosegnet 10093 hetero K2,0.1
+J541,W3,homo_refine_new,completed,multiclass cryosegnet 10093 refine class 0,2.71
+J542,W3,homo_refine_new,completed,multiclass cryosegnet 10093 refine class 1,2.71
+J543,W3,reslog,completed,reslog cryosegnet 10093 2D route J391,0.0
+J544,W3,homo_abinit,completed,multiclass cryotransformer 10093 abinit K2,0.22
+J545,W3,hetero_refine,completed,multiclass cryotransformer 10093 hetero K2,0.17
+J546,W3,homo_refine_new,completed,multiclass cryotransformer 10093 refine class 0,2.74
+J547,W3,homo_refine_new,completed,multiclass cryotransformer 10093 refine class 1,3.62
+J548,W3,reslog,completed,reslog cryotransformer 10093 2D route J437,0.0
+J549,W4,homo_abinit,completed,multiclass cryolo 10345 abinit K2,0.05
+J550,W4,hetero_refine,completed,multiclass cryolo 10345 hetero K2,0.07
+J551,W4,homo_refine_new,completed,multiclass cryolo 10345 refine class 0,0.33
+J552,W4,homo_refine_new,completed,multiclass cryolo 10345 refine class 1,0.8
+J553,W4,reslog,completed,reslog cryolo 10345 2D route J147,0.0
+J554,W4,homo_abinit,completed,multiclass topaz 10345 abinit K2,0.06
+J555,W4,hetero_refine,completed,multiclass topaz 10345 hetero K2,0.08
+J556,W4,homo_refine_new,completed,multiclass topaz 10345 refine class 0,0.49
+J557,W4,homo_refine_new,completed,multiclass topaz 10345 refine class 1,0.34
+J558,W4,reslog,completed,reslog topaz 10345 2D route J156,0.0
+J559,W4,homo_abinit,completed,multiclass partinet 10345 abinit K2,0.09
+J560,W4,hetero_refine,completed,multiclass partinet 10345 hetero K2,0.11
+J561,W4,homo_refine_new,completed,multiclass partinet 10345 refine class 0,0.51
+J562,W4,homo_refine_new,completed,multiclass partinet 10345 refine class 1,0.83
+J563,W4,reslog,completed,reslog partinet 10345 2D route J332,0.0
+J564,W4,homo_abinit,completed,multiclass cryosegnet 10345 abinit K2,0.06
+J565,W4,hetero_refine,completed,multiclass cryosegnet 10345 hetero K2,0.08
+J566,W4,homo_refine_new,completed,multiclass cryosegnet 10345 refine class 0,0.5
+J567,W4,homo_refine_new,completed,multiclass cryosegnet 10345 refine class 1,0.49
+J568,W4,reslog,completed,reslog cryosegnet 10345 2D route J397,0.0
+J569,W4,homo_abinit,completed,multiclass cryotransformer 10345 abinit K2,0.11
+J570,W4,hetero_refine,completed,multiclass cryotransformer 10345 hetero K2,0.14
+J571,W4,homo_refine_new,completed,multiclass cryotransformer 10345 refine class 0,0.52
+J572,W4,homo_refine_new,completed,multiclass cryotransformer 10345 refine class 1,0.85
+J573,W4,reslog,completed,reslog cryotransformer 10345 2D route J443,0.0
+J574,W5,homo_abinit,completed,multiclass cryolo 10389 abinit K2,0.04
+J575,W5,hetero_refine,completed,multiclass cryolo 10389 hetero K2,0.07
+J576,W5,homo_refine_new,completed,multiclass cryolo 10389 refine class 0,1.91
+J577,W5,homo_refine_new,completed,multiclass cryolo 10389 refine class 1,3.69
+J578,W5,reslog,completed,reslog cryolo 10389 2D route J227,0.0
+J579,W5,homo_abinit,completed,multiclass topaz 10389 abinit K2,0.05
+J580,W5,hetero_refine,completed,multiclass topaz 10389 hetero K2,0.07
+J581,W5,homo_refine_new,completed,multiclass topaz 10389 refine class 0,1.91
+J582,W5,homo_refine_new,completed,multiclass topaz 10389 refine class 1,5.46
+J583,W5,reslog,completed,reslog topaz 10389 2D route J230,0.0
+J584,W5,homo_abinit,completed,multiclass partinet 10389 abinit K2,0.14
+J585,W5,hetero_refine,completed,multiclass partinet 10389 hetero K2,0.16
+J586,W5,homo_refine_new,completed,multiclass partinet 10389 refine class 0,6.43
+J587,W5,homo_refine_new,completed,multiclass partinet 10389 refine class 1,2.85
+J588,W5,reslog,completed,reslog partinet 10389 2D route J353,0.0
+J589,W5,homo_abinit,completed,multiclass cryosegnet 10389 abinit K2,0.05
+J590,W5,hetero_refine,completed,multiclass cryosegnet 10389 hetero K2,0.08
+J591,W5,homo_refine_new,completed,multiclass cryosegnet 10389 refine class 0,5.46
+J592,W5,homo_refine_new,completed,multiclass cryosegnet 10389 refine class 1,2.8
+J593,W5,reslog,completed,reslog cryosegnet 10389 2D route J419,0.0
+J594,W5,homo_abinit,completed,multiclass cryotransformer 10389 abinit K2,0.08
+J595,W5,hetero_refine,completed,multiclass cryotransformer 10389 hetero K2,0.11
+J596,W5,homo_refine_new,completed,multiclass cryotransformer 10389 refine class 0,3.7
+J597,W5,homo_refine_new,completed,multiclass cryotransformer 10389 refine class 1,6.4
+J598,W5,reslog,completed,reslog cryotransformer 10389 2D route J465,0.0
+J599,W6,homo_abinit,completed,multiclass cryolo 10532 abinit K2,0.05
+J600,W6,hetero_refine,completed,multiclass cryolo 10532 hetero K2,0.1
+J601,W6,homo_refine_new,completed,multiclass cryolo 10532 refine class 0,0.67
+J602,W6,homo_refine_new,completed,multiclass cryolo 10532 refine class 1,0.49
+J603,W6,reslog,completed,reslog cryolo 10532 2D route J243,0.0
+J604,W6,homo_abinit,completed,multiclass topaz 10532 abinit K2,0.05
+J605,W6,hetero_refine,completed,multiclass topaz 10532 hetero K2,0.1
+J606,W6,homo_refine_new,completed,multiclass topaz 10532 refine class 0,0.67
+J607,W6,homo_refine_new,completed,multiclass topaz 10532 refine class 1,0.34
+J608,W6,reslog,completed,reslog topaz 10532 2D route J250,0.0
+J609,W6,homo_abinit,completed,multiclass partinet 10532 abinit K2,0.14
+J610,W6,hetero_refine,completed,multiclass partinet 10532 hetero K2,0.19
+J611,W6,homo_refine_new,completed,multiclass partinet 10532 refine class 0,1.08
+J612,W6,homo_refine_new,completed,multiclass partinet 10532 refine class 1,0.7
+J613,W6,reslog,completed,reslog partinet 10532 2D route J338,0.0
+J614,W6,homo_abinit,completed,multiclass cryosegnet 10532 abinit K2,0.04
+J615,W6,hetero_refine,completed,multiclass cryosegnet 10532 hetero K2,0.1
+J616,W6,homo_refine_new,completed,multiclass cryosegnet 10532 refine class 0,0.66
+J617,W6,homo_refine_new,completed,multiclass cryosegnet 10532 refine class 1,0.5
+J618,W6,reslog,completed,reslog cryosegnet 10532 2D route J403,0.0
+J619,W6,homo_abinit,completed,multiclass cryotransformer 10532 abinit K2,0.14
+J620,W6,hetero_refine,completed,multiclass cryotransformer 10532 hetero K2,0.19
+J621,W6,homo_refine_new,completed,multiclass cryotransformer 10532 refine class 0,0.7
+J622,W6,homo_refine_new,completed,multiclass cryotransformer 10532 refine class 1,1.25
+J623,W6,reslog,completed,reslog cryotransformer 10532 2D route J449,0.0
+J624,W7,homo_abinit,completed,multiclass cryolo 11056 abinit K2,0.11
+J625,W7,hetero_refine,completed,multiclass cryolo 11056 hetero K2,0.13
+J626,W7,homo_refine_new,completed,multiclass cryolo 11056 refine class 0,8.65
+J627,W7,homo_refine_new,completed,multiclass cryolo 11056 refine class 1,10.3
+J628,W7,reslog,completed,reslog cryolo 11056 2D route J266,0.0
+J629,W7,homo_abinit,completed,multiclass topaz 11056 abinit K2,0.1
+J630,W7,hetero_refine,completed,multiclass topaz 11056 hetero K2,0.13
+J631,W7,homo_refine_new,completed,multiclass topaz 11056 refine class 0,6.96
+J632,W7,homo_refine_new,completed,multiclass topaz 11056 refine class 1,8.65
+J633,W7,reslog,completed,reslog topaz 11056 2D route J273,0.0
+J634,W7,homo_abinit,completed,multiclass partinet 11056 abinit K2,0.14
+J635,W7,hetero_refine,completed,multiclass partinet 11056 hetero K2,0.16
+J636,W7,homo_refine_new,completed,multiclass partinet 11056 refine class 0,8.65
+J637,W7,homo_refine_new,completed,multiclass partinet 11056 refine class 1,12.05
+J638,W7,reslog,completed,reslog partinet 11056 2D route J344,0.0
+J639,W7,homo_abinit,completed,multiclass cryosegnet 11056 abinit K2,0.1
+J640,W7,hetero_refine,completed,multiclass cryosegnet 11056 hetero K2,0.12
+J641,W7,homo_refine_new,completed,multiclass cryosegnet 11056 refine class 0,8.64
+J642,W7,homo_refine_new,completed,multiclass cryosegnet 11056 refine class 1,8.63
+J643,W7,reslog,completed,reslog cryosegnet 11056 2D route J409,0.0
+J644,W7,homo_abinit,completed,multiclass cryotransformer 11056 abinit K2,0.14
+J645,W7,hetero_refine,completed,multiclass cryotransformer 11056 hetero K2,0.16
+J646,W7,homo_refine_new,completed,multiclass cryotransformer 11056 refine class 0,8.66
+J647,W7,homo_refine_new,completed,multiclass cryotransformer 11056 refine class 1,10.36
+J648,W7,reslog,completed,reslog cryotransformer 11056 2D route J455,0.0
+J649,W1,remove_duplicate_particles,completed,dedup 45A cryolo 10017 2D rmdup,0.02
+J650,W1,homo_abinit,completed,dedup 45A cryolo 10017 2D abinit,0.04
+J651,W1,homo_refine_new,completed,dedup 45A cryolo 10017 2D refine,0.21
+J652,W1,reslog,completed,dedup 45A cryolo 10017 2D reslog,0.0
+J653,W1,remove_duplicate_particles,completed,dedup 45A cryolo 10017 MC rmdup,0.02
+J654,W1,homo_abinit,completed,dedup 45A cryolo 10017 MC abinit K2,0.08
+J655,W1,hetero_refine,completed,dedup 45A cryolo 10017 MC hetero K2,0.11
+J656,W1,homo_refine_new,completed,dedup 45A cryolo 10017 MC refine class 0,0.12
+J657,W1,homo_refine_new,completed,dedup 45A cryolo 10017 MC refine class 1,0.28
+J658,W1,remove_duplicate_particles,completed,dedup 45A topaz 10017 2D rmdup,0.01
+J659,W1,homo_abinit,completed,dedup 45A topaz 10017 2D abinit,0.02
+J660,W1,homo_refine_new,completed,dedup 45A topaz 10017 2D refine,0.25
+J661,W1,reslog,completed,dedup 45A topaz 10017 2D reslog,0.0
+J662,W1,remove_duplicate_particles,completed,dedup 45A topaz 10017 MC rmdup,0.01
+J663,W1,homo_abinit,completed,dedup 45A topaz 10017 MC abinit K2,0.05
+J664,W1,hetero_refine,completed,dedup 45A topaz 10017 MC hetero K2,0.08
+J665,W1,homo_refine_new,completed,dedup 45A topaz 10017 MC refine class 0,0.19
+J666,W1,homo_refine_new,completed,dedup 45A topaz 10017 MC refine class 1,0.18
+J667,W1,remove_duplicate_particles,completed,dedup 45A partinet 10017 2D rmdup,0.02
+J668,W1,homo_abinit,completed,dedup 45A partinet 10017 2D abinit,0.04
+J669,W1,homo_refine_new,completed,dedup 45A partinet 10017 2D refine,0.28
+J670,W1,reslog,completed,dedup 45A partinet 10017 2D reslog,0.0
+J671,W1,remove_duplicate_particles,completed,dedup 45A partinet 10017 MC rmdup,0.02
+J672,W1,homo_abinit,completed,dedup 45A partinet 10017 MC abinit K2,0.08
+J673,W1,hetero_refine,completed,dedup 45A partinet 10017 MC hetero K2,0.1
+J674,W1,homo_refine_new,completed,dedup 45A partinet 10017 MC refine class 0,0.21
+J675,W1,homo_refine_new,completed,dedup 45A partinet 10017 MC refine class 1,0.18
+J676,W1,remove_duplicate_particles,completed,dedup 45A cryosegnet 10017 2D rmdup,0.01
+J677,W1,homo_abinit,completed,dedup 45A cryosegnet 10017 2D abinit,0.01
+J678,W1,homo_refine_new,completed,dedup 45A cryosegnet 10017 2D refine,0.13
+J679,W1,reslog,completed,dedup 45A cryosegnet 10017 2D reslog,0.0
+J680,W1,remove_duplicate_particles,completed,dedup 45A cryosegnet 10017 MC rmdup,0.01
+J681,W1,homo_abinit,completed,dedup 45A cryosegnet 10017 MC abinit K2,0.04
+J682,W1,hetero_refine,completed,dedup 45A cryosegnet 10017 MC hetero K2,0.07
+J683,W1,homo_refine_new,completed,dedup 45A cryosegnet 10017 MC refine class 0,0.12
+J684,W1,homo_refine_new,completed,dedup 45A cryosegnet 10017 MC refine class 1,0.18
+J685,W1,remove_duplicate_particles,completed,dedup 45A cryotransformer 10017 2D rmdup,0.02
+J686,W1,homo_abinit,completed,dedup 45A cryotransformer 10017 2D abinit,0.03
+J687,W1,homo_refine_new,completed,dedup 45A cryotransformer 10017 2D refine,0.2
+J688,W1,reslog,completed,dedup 45A cryotransformer 10017 2D reslog,0.0
+J689,W1,remove_duplicate_particles,completed,dedup 45A cryotransformer 10017 MC rmdup,0.02
+J690,W1,homo_abinit,completed,dedup 45A cryotransformer 10017 MC abinit K2,0.06
+J691,W1,hetero_refine,completed,dedup 45A cryotransformer 10017 MC hetero K2,0.09
+J692,W1,homo_refine_new,completed,dedup 45A cryotransformer 10017 MC refine class 0,0.2
+J693,W1,homo_refine_new,completed,dedup 45A cryotransformer 10017 MC refine class 1,0.13
+J694,W2,remove_duplicate_particles,completed,dedup 50A cryolo 10081 2D rmdup,0.02
+J695,W2,homo_abinit,completed,dedup 50A cryolo 10081 2D abinit,0.04
+J696,W2,homo_refine_new,completed,dedup 50A cryolo 10081 2D refine,0.46
+J697,W2,reslog,completed,dedup 50A cryolo 10081 2D reslog,0.0
+J698,W2,remove_duplicate_particles,completed,dedup 50A cryolo 10081 MC rmdup,0.02
+J699,W2,homo_abinit,completed,dedup 50A cryolo 10081 MC abinit K2,0.05
+J700,W2,hetero_refine,completed,dedup 50A cryolo 10081 MC hetero K2,0.1
+J701,W2,homo_refine_new,completed,dedup 50A cryolo 10081 MC refine class 0,0.17
+J702,W2,homo_refine_new,completed,dedup 50A cryolo 10081 MC refine class 1,0.37
+J703,W2,remove_duplicate_particles,completed,dedup 50A topaz 10081 2D rmdup,0.02
+J704,W2,homo_abinit,completed,dedup 50A topaz 10081 2D abinit,0.03
+J705,W2,homo_refine_new,completed,dedup 50A topaz 10081 2D refine,0.27
+J706,W2,reslog,completed,dedup 50A topaz 10081 2D reslog,0.0
+J707,W2,remove_duplicate_particles,completed,dedup 50A topaz 10081 MC rmdup,0.02
+J708,W2,homo_abinit,completed,dedup 50A topaz 10081 MC abinit K2,0.05
+J709,W2,hetero_refine,completed,dedup 50A topaz 10081 MC hetero K2,0.11
+J710,W2,homo_refine_new,completed,dedup 50A topaz 10081 MC refine class 0,0.26
+J711,W2,homo_refine_new,completed,dedup 50A topaz 10081 MC refine class 1,0.37
+J712,W2,remove_duplicate_particles,completed,dedup 50A partinet 10081 2D rmdup,0.02
+J713,W2,homo_abinit,completed,dedup 50A partinet 10081 2D abinit,0.04
+J714,W2,homo_refine_new,completed,dedup 50A partinet 10081 2D refine,0.46
+J715,W2,reslog,completed,dedup 50A partinet 10081 2D reslog,0.0
+J716,W2,remove_duplicate_particles,completed,dedup 50A partinet 10081 MC rmdup,0.02
+J717,W2,homo_abinit,completed,dedup 50A partinet 10081 MC abinit K2,0.06
+J718,W2,hetero_refine,completed,dedup 50A partinet 10081 MC hetero K2,0.11
+J719,W2,homo_refine_new,completed,dedup 50A partinet 10081 MC refine class 0,0.26
+J720,W2,homo_refine_new,completed,dedup 50A partinet 10081 MC refine class 1,0.37
+J721,W2,remove_duplicate_particles,completed,dedup 50A cryosegnet 10081 2D rmdup,0.02
+J722,W2,homo_abinit,completed,dedup 50A cryosegnet 10081 2D abinit,0.04
+J723,W2,homo_refine_new,completed,dedup 50A cryosegnet 10081 2D refine,0.37
+J724,W2,reslog,completed,dedup 50A cryosegnet 10081 2D reslog,0.0
+J725,W2,remove_duplicate_particles,completed,dedup 50A cryosegnet 10081 MC rmdup,0.03
+J726,W2,homo_abinit,completed,dedup 50A cryosegnet 10081 MC abinit K2,0.04
+J727,W2,hetero_refine,completed,dedup 50A cryosegnet 10081 MC hetero K2,0.1
+J728,W2,homo_refine_new,completed,dedup 50A cryosegnet 10081 MC refine class 0,0.17
+J729,W2,homo_refine_new,completed,dedup 50A cryosegnet 10081 MC refine class 1,0.37
+J730,W2,remove_duplicate_particles,completed,dedup 50A cryotransformer 10081 2D rmdup,0.02
+J731,W2,homo_abinit,completed,dedup 50A cryotransformer 10081 2D abinit,0.04
+J732,W2,homo_refine_new,completed,dedup 50A cryotransformer 10081 2D refine,0.37
+J733,W2,reslog,completed,dedup 50A cryotransformer 10081 2D reslog,0.0
+J734,W2,remove_duplicate_particles,completed,dedup 50A cryotransformer 10081 MC rmdup,0.03
+J735,W2,homo_abinit,completed,dedup 50A cryotransformer 10081 MC abinit K2,0.07
+J736,W2,hetero_refine,completed,dedup 50A cryotransformer 10081 MC hetero K2,0.12
+J737,W2,homo_refine_new,completed,dedup 50A cryotransformer 10081 MC refine class 0,0.42
+J738,W2,homo_refine_new,completed,dedup 50A cryotransformer 10081 MC refine class 1,0.38
+J739,W3,remove_duplicate_particles,completed,dedup 90A cryolo 10093 2D rmdup,0.01
+J740,W3,homo_abinit,completed,dedup 90A cryolo 10093 2D abinit,0.02
+J741,W3,homo_refine_new,completed,dedup 90A cryolo 10093 2D refine,2.71
+J742,W3,reslog,completed,dedup 90A cryolo 10093 2D reslog,0.0
+J743,W3,remove_duplicate_particles,completed,dedup 90A cryolo 10093 MC rmdup,0.01
+J744,W3,homo_abinit,completed,dedup 90A cryolo 10093 MC abinit K2,0.14
+J745,W3,hetero_refine,completed,dedup 90A cryolo 10093 MC hetero K2,0.09
+J746,W3,homo_refine_new,completed,dedup 90A cryolo 10093 MC refine class 0,2.71
+J747,W3,homo_refine_new,completed,dedup 90A cryolo 10093 MC refine class 1,2.71
+J748,W3,remove_duplicate_particles,completed,dedup 90A topaz 10093 2D rmdup,0.0
+J749,W3,homo_abinit,completed,dedup 90A topaz 10093 2D abinit,0.01
+J750,W3,homo_refine_new,completed,dedup 90A topaz 10093 2D refine,2.7
+J751,W3,reslog,completed,dedup 90A topaz 10093 2D reslog,0.0
+J752,W3,remove_duplicate_particles,completed,dedup 90A topaz 10093 MC rmdup,0.01
+J753,W3,homo_abinit,completed,dedup 90A topaz 10093 MC abinit K2,0.12
+J754,W3,hetero_refine,completed,dedup 90A topaz 10093 MC hetero K2,0.07
+J755,W3,homo_refine_new,completed,dedup 90A topaz 10093 MC refine class 0,2.7
+J756,W3,homo_refine_new,completed,dedup 90A topaz 10093 MC refine class 1,1.84
+J757,W3,remove_duplicate_particles,completed,dedup 90A partinet 10093 2D rmdup,0.03
+J758,W3,homo_abinit,completed,dedup 90A partinet 10093 2D abinit,0.05
+J759,W3,homo_refine_new,completed,dedup 90A partinet 10093 2D refine,3.6
+J760,W3,reslog,completed,dedup 90A partinet 10093 2D reslog,0.0
+J761,W3,remove_duplicate_particles,completed,dedup 90A partinet 10093 MC rmdup,0.04
+J762,W3,homo_abinit,completed,dedup 90A partinet 10093 MC abinit K2,0.2
+J763,W3,hetero_refine,completed,dedup 90A partinet 10093 MC hetero K2,0.15
+J764,W3,homo_refine_new,completed,dedup 90A partinet 10093 MC refine class 0,3.6
+J765,W3,homo_refine_new,completed,dedup 90A partinet 10093 MC refine class 1,2.74
+J766,W3,remove_duplicate_particles,completed,dedup 90A cryosegnet 10093 2D rmdup,0.02
+J767,W3,homo_abinit,completed,dedup 90A cryosegnet 10093 2D abinit,0.03
+J768,W3,homo_refine_new,completed,dedup 90A cryosegnet 10093 2D refine,3.58
+J769,W3,reslog,completed,dedup 90A cryosegnet 10093 2D reslog,0.0
+J770,W3,remove_duplicate_particles,completed,dedup 90A cryosegnet 10093 MC rmdup,0.02
+J771,W3,homo_abinit,completed,dedup 90A cryosegnet 10093 MC abinit K2,0.15
+J772,W3,hetero_refine,completed,dedup 90A cryosegnet 10093 MC hetero K2,0.1
+J773,W3,homo_refine_new,completed,dedup 90A cryosegnet 10093 MC refine class 0,2.71
+J774,W3,homo_refine_new,completed,dedup 90A cryosegnet 10093 MC refine class 1,3.57
+J775,W3,remove_duplicate_particles,completed,dedup 90A cryotransformer 10093 2D rmdup,0.03
+J776,W3,homo_abinit,completed,dedup 90A cryotransformer 10093 2D abinit,0.04
+J777,W3,homo_refine_new,completed,dedup 90A cryotransformer 10093 2D refine,3.59
+J778,W3,reslog,completed,dedup 90A cryotransformer 10093 2D reslog,0.0
+J779,W3,remove_duplicate_particles,completed,dedup 90A cryotransformer 10093 MC rmdup,0.06
+J780,W3,homo_abinit,completed,dedup 90A cryotransformer 10093 MC abinit K2,0.21
+J781,W3,hetero_refine,completed,dedup 90A cryotransformer 10093 MC hetero K2,0.16
+J782,W3,homo_refine_new,completed,dedup 90A cryotransformer 10093 MC refine class 0,3.6
+J783,W3,homo_refine_new,completed,dedup 90A cryotransformer 10093 MC refine class 1,3.61
+J784,W4,remove_duplicate_particles,completed,dedup 30A cryolo 10345 2D rmdup,0.0
+J785,W4,homo_abinit,completed,dedup 30A cryolo 10345 2D abinit,0.01
+J786,W4,homo_refine_new,completed,dedup 30A cryolo 10345 2D refine,0.33
+J787,W4,reslog,completed,dedup 30A cryolo 10345 2D reslog,0.0
+J788,W4,remove_duplicate_particles,completed,dedup 30A cryolo 10345 MC rmdup,0.01
+J789,W4,homo_abinit,completed,dedup 30A cryolo 10345 MC abinit K2,0.05
+J790,W4,hetero_refine,completed,dedup 30A cryolo 10345 MC hetero K2,0.07
+J791,W4,homo_refine_new,completed,dedup 30A cryolo 10345 MC refine class 0,0.34
+J792,W4,homo_refine_new,completed,dedup 30A cryolo 10345 MC refine class 1,0.33
+J793,W4,remove_duplicate_particles,completed,dedup 30A topaz 10345 2D rmdup,0.0
+J794,W4,homo_abinit,completed,dedup 30A topaz 10345 2D abinit,0.01
+J795,W4,homo_refine_new,completed,dedup 30A topaz 10345 2D refine,0.64
+J796,W4,reslog,completed,dedup 30A topaz 10345 2D reslog,0.0
+J797,W4,remove_duplicate_particles,completed,dedup 30A topaz 10345 MC rmdup,0.01
+J798,W4,homo_abinit,completed,dedup 30A topaz 10345 MC abinit K2,0.06
+J799,W4,hetero_refine,completed,dedup 30A topaz 10345 MC hetero K2,0.08
+J800,W4,homo_refine_new,completed,dedup 30A topaz 10345 MC refine class 0,0.49
+J801,W4,homo_refine_new,completed,dedup 30A topaz 10345 MC refine class 1,0.49
+J802,W4,remove_duplicate_particles,completed,dedup 30A partinet 10345 2D rmdup,0.01
+J803,W4,homo_abinit,completed,dedup 30A partinet 10345 2D abinit,0.02
+J804,W4,homo_refine_new,completed,dedup 30A partinet 10345 2D refine,0.5
+J805,W4,reslog,completed,dedup 30A partinet 10345 2D reslog,0.0
+J806,W4,remove_duplicate_particles,completed,dedup 30A partinet 10345 MC rmdup,0.03
+J807,W4,homo_abinit,completed,dedup 30A partinet 10345 MC abinit K2,0.09
+J808,W4,hetero_refine,completed,dedup 30A partinet 10345 MC hetero K2,0.11
+J809,W4,homo_refine_new,completed,dedup 30A partinet 10345 MC refine class 0,0.67
+J810,W4,homo_refine_new,completed,dedup 30A partinet 10345 MC refine class 1,0.67
+J811,W4,remove_duplicate_particles,completed,dedup 30A cryosegnet 10345 2D rmdup,0.01
+J812,W4,homo_abinit,completed,dedup 30A cryosegnet 10345 2D abinit,0.01
+J813,W4,homo_refine_new,completed,dedup 30A cryosegnet 10345 2D refine,0.49
+J814,W4,reslog,completed,dedup 30A cryosegnet 10345 2D reslog,0.0
+J815,W4,remove_duplicate_particles,completed,dedup 30A cryosegnet 10345 MC rmdup,0.01
+J816,W4,homo_abinit,completed,dedup 30A cryosegnet 10345 MC abinit K2,0.05
+J817,W4,hetero_refine,completed,dedup 30A cryosegnet 10345 MC hetero K2,0.08
+J818,W4,homo_refine_new,completed,dedup 30A cryosegnet 10345 MC refine class 0,0.34
+J819,W4,homo_refine_new,completed,dedup 30A cryosegnet 10345 MC refine class 1,0.33
+J820,W4,remove_duplicate_particles,completed,dedup 30A cryotransformer 10345 2D rmdup,0.01
+J821,W4,homo_abinit,completed,dedup 30A cryotransformer 10345 2D abinit,0.02
+J822,W4,homo_refine_new,completed,dedup 30A cryotransformer 10345 2D refine,0.5
+J823,W4,reslog,completed,dedup 30A cryotransformer 10345 2D reslog,0.0
+J824,W4,remove_duplicate_particles,completed,dedup 30A cryotransformer 10345 MC rmdup,0.04
+J825,W4,homo_abinit,completed,dedup 30A cryotransformer 10345 MC abinit K2,0.11
+J826,W4,hetero_refine,completed,dedup 30A cryotransformer 10345 MC hetero K2,0.14
+J827,W4,homo_refine_new,completed,dedup 30A cryotransformer 10345 MC refine class 0,0.68
+J828,W4,homo_refine_new,completed,dedup 30A cryotransformer 10345 MC refine class 1,0.68
+J829,W5,remove_duplicate_particles,completed,dedup 80A cryolo 10389 2D rmdup,0.0
+J830,W5,homo_abinit,completed,dedup 80A cryolo 10389 2D abinit,0.02
+J831,W5,homo_refine_new,completed,dedup 80A cryolo 10389 2D refine,4.57
+J832,W5,reslog,completed,dedup 80A cryolo 10389 2D reslog,0.0
+J833,W5,remove_duplicate_particles,completed,dedup 80A cryolo 10389 MC rmdup,0.01
+J834,W5,homo_abinit,completed,dedup 80A cryolo 10389 MC abinit K2,0.04
+J835,W5,hetero_refine,completed,dedup 80A cryolo 10389 MC hetero K2,0.07
+J836,W5,homo_refine_new,completed,dedup 80A cryolo 10389 MC refine class 0,4.58
+J837,W5,homo_refine_new,completed,dedup 80A cryolo 10389 MC refine class 1,1.91
+J838,W5,remove_duplicate_particles,completed,dedup 80A topaz 10389 2D rmdup,0.0
+J839,W5,homo_abinit,completed,dedup 80A topaz 10389 2D abinit,0.02
+J840,W5,homo_refine_new,completed,dedup 80A topaz 10389 2D refine,2.8
+J841,W5,reslog,completed,dedup 80A topaz 10389 2D reslog,0.0
+J842,W5,remove_duplicate_particles,completed,dedup 80A topaz 10389 MC rmdup,0.01
+J843,W5,homo_abinit,completed,dedup 80A topaz 10389 MC abinit K2,0.05
+J844,W5,hetero_refine,completed,dedup 80A topaz 10389 MC hetero K2,0.07
+J845,W5,homo_refine_new,completed,dedup 80A topaz 10389 MC refine class 0,1.91
+J846,W5,homo_refine_new,completed,dedup 80A topaz 10389 MC refine class 1,4.58
+J847,W5,remove_duplicate_particles,completed,dedup 80A partinet 10389 2D rmdup,0.01
+J848,W5,homo_abinit,completed,dedup 80A partinet 10389 2D abinit,0.03
+J849,W5,homo_refine_new,completed,dedup 80A partinet 10389 2D refine,4.58
+J850,W5,reslog,completed,dedup 80A partinet 10389 2D reslog,0.0
+J851,W5,remove_duplicate_particles,completed,dedup 80A partinet 10389 MC rmdup,0.05
+J852,W5,homo_abinit,completed,dedup 80A partinet 10389 MC abinit K2,0.12
+J853,W5,hetero_refine,completed,dedup 80A partinet 10389 MC hetero K2,0.15
+J854,W5,homo_refine_new,completed,dedup 80A partinet 10389 MC refine class 0,2.84
+J855,W5,homo_refine_new,completed,dedup 80A partinet 10389 MC refine class 1,6.41
+J856,W5,remove_duplicate_particles,completed,dedup 80A cryosegnet 10389 2D rmdup,0.0
+J857,W5,homo_abinit,completed,dedup 80A cryosegnet 10389 2D abinit,0.02
+J858,W5,homo_refine_new,completed,dedup 80A cryosegnet 10389 2D refine,4.57
+J859,W5,reslog,completed,dedup 80A cryosegnet 10389 2D reslog,0.0
+J860,W5,remove_duplicate_particles,completed,dedup 80A cryosegnet 10389 MC rmdup,0.01
+J861,W5,homo_abinit,completed,dedup 80A cryosegnet 10389 MC abinit K2,0.05
+J862,W5,hetero_refine,completed,dedup 80A cryosegnet 10389 MC hetero K2,0.07
+J863,W5,homo_refine_new,completed,dedup 80A cryosegnet 10389 MC refine class 0,1.91
+J864,W5,homo_refine_new,completed,dedup 80A cryosegnet 10389 MC refine class 1,4.57
+J865,W5,remove_duplicate_particles,completed,dedup 80A cryotransformer 10389 2D rmdup,0.01
+J866,W5,homo_abinit,completed,dedup 80A cryotransformer 10389 2D abinit,0.03
+J867,W5,homo_refine_new,completed,dedup 80A cryotransformer 10389 2D refine,4.58
+J868,W5,reslog,completed,dedup 80A cryotransformer 10389 2D reslog,0.0
+J869,W5,remove_duplicate_particles,completed,dedup 80A cryotransformer 10389 MC rmdup,0.03
+J870,W5,homo_abinit,completed,dedup 80A cryotransformer 10389 MC abinit K2,0.06
+J871,W5,hetero_refine,completed,dedup 80A cryotransformer 10389 MC hetero K2,0.09
+J872,W5,homo_refine_new,completed,dedup 80A cryotransformer 10389 MC refine class 0,6.37
+J873,W5,homo_refine_new,completed,dedup 80A cryotransformer 10389 MC refine class 1,2.81
+J874,W6,remove_duplicate_particles,completed,dedup 35A cryolo 10532 2D rmdup,0.01
+J875,W6,homo_abinit,completed,dedup 35A cryolo 10532 2D abinit,0.02
+J876,W6,homo_refine_new,completed,dedup 35A cryolo 10532 2D refine,0.82
+J877,W6,reslog,completed,dedup 35A cryolo 10532 2D reslog,0.0
+J878,W6,remove_duplicate_particles,completed,dedup 35A cryolo 10532 MC rmdup,0.02
+J879,W6,homo_abinit,completed,dedup 35A cryolo 10532 MC abinit K2,0.05
+J880,W6,hetero_refine,completed,dedup 35A cryolo 10532 MC hetero K2,0.1
+J881,W6,homo_refine_new,completed,dedup 35A cryolo 10532 MC refine class 0,0.49
+J882,W6,homo_refine_new,completed,dedup 35A cryolo 10532 MC refine class 1,0.67
+J883,W6,remove_duplicate_particles,completed,dedup 35A topaz 10532 2D rmdup,0.01
+J884,W6,homo_abinit,completed,dedup 35A topaz 10532 2D abinit,0.02
+J885,W6,homo_refine_new,completed,dedup 35A topaz 10532 2D refine,0.66
+J886,W6,reslog,completed,dedup 35A topaz 10532 2D reslog,0.0
+J887,W6,remove_duplicate_particles,completed,dedup 35A topaz 10532 MC rmdup,0.02
+J888,W6,homo_abinit,completed,dedup 35A topaz 10532 MC abinit K2,0.05
+J889,W6,hetero_refine,completed,dedup 35A topaz 10532 MC hetero K2,0.1
+J890,W6,homo_refine_new,completed,dedup 35A topaz 10532 MC refine class 0,0.67
+J891,W6,homo_refine_new,completed,dedup 35A topaz 10532 MC refine class 1,0.34
+J892,W6,remove_duplicate_particles,completed,dedup 35A partinet 10532 2D rmdup,0.03
+J893,W6,homo_abinit,completed,dedup 35A partinet 10532 2D abinit,0.05
+J894,W6,homo_refine_new,completed,dedup 35A partinet 10532 2D refine,0.69
+J895,W6,reslog,completed,dedup 35A partinet 10532 2D reslog,0.0
+J896,W6,remove_duplicate_particles,completed,dedup 35A partinet 10532 MC rmdup,0.07
+J897,W6,homo_abinit,completed,dedup 35A partinet 10532 MC abinit K2,0.14
+J898,W6,hetero_refine,completed,dedup 35A partinet 10532 MC hetero K2,0.19
+J899,W6,homo_refine_new,completed,dedup 35A partinet 10532 MC refine class 0,1.08
+J900,W6,homo_refine_new,completed,dedup 35A partinet 10532 MC refine class 1,0.7
+J901,W6,remove_duplicate_particles,completed,dedup 35A cryosegnet 10532 2D rmdup,0.01
+J902,W6,homo_abinit,completed,dedup 35A cryosegnet 10532 2D abinit,0.02
+J903,W6,homo_refine_new,completed,dedup 35A cryosegnet 10532 2D refine,0.81
+J904,W6,reslog,completed,dedup 35A cryosegnet 10532 2D reslog,0.0
+J905,W6,remove_duplicate_particles,completed,dedup 35A cryosegnet 10532 MC rmdup,0.02
+J906,W6,homo_abinit,completed,dedup 35A cryosegnet 10532 MC abinit K2,0.04
+J907,W6,hetero_refine,completed,dedup 35A cryosegnet 10532 MC hetero K2,0.09
+J908,W6,homo_refine_new,completed,dedup 35A cryosegnet 10532 MC refine class 0,0.49
+J909,W6,homo_refine_new,completed,dedup 35A cryosegnet 10532 MC refine class 1,0.5
+J910,W6,remove_duplicate_particles,completed,dedup 35A cryotransformer 10532 2D rmdup,0.03
+J911,W6,homo_abinit,completed,dedup 35A cryotransformer 10532 2D abinit,0.04
+J912,W6,homo_refine_new,completed,dedup 35A cryotransformer 10532 2D refine,0.68
+J913,W6,reslog,completed,dedup 35A cryotransformer 10532 2D reslog,0.0
+J914,W6,remove_duplicate_particles,completed,dedup 35A cryotransformer 10532 MC rmdup,0.07
+J915,W6,homo_abinit,completed,dedup 35A cryotransformer 10532 MC abinit K2,0.13
+J916,W6,hetero_refine,completed,dedup 35A cryotransformer 10532 MC hetero K2,0.19
+J917,W6,homo_refine_new,completed,dedup 35A cryotransformer 10532 MC refine class 0,0.86
+J918,W6,homo_refine_new,completed,dedup 35A cryotransformer 10532 MC refine class 1,1.07
+J919,W7,remove_duplicate_particles,completed,dedup 30A cryolo 11056 2D rmdup,0.01
+J920,W7,homo_abinit,completed,dedup 30A cryolo 11056 2D abinit,0.02
+J921,W7,homo_refine_new,completed,dedup 30A cryolo 11056 2D refine,8.61
+J922,W7,reslog,completed,dedup 30A cryolo 11056 2D reslog,0.0
+J923,W7,remove_duplicate_particles,completed,dedup 30A cryolo 11056 MC rmdup,0.04
+J924,W7,homo_abinit,completed,dedup 30A cryolo 11056 MC abinit K2,0.11
+J925,W7,hetero_refine,completed,dedup 30A cryolo 11056 MC hetero K2,0.13
+J926,W7,homo_refine_new,completed,dedup 30A cryolo 11056 MC refine class 0,10.33
+J927,W7,homo_refine_new,completed,dedup 30A cryolo 11056 MC refine class 1,8.63
+J928,W7,remove_duplicate_particles,completed,dedup 30A topaz 11056 2D rmdup,0.01
+J929,W7,homo_abinit,completed,dedup 30A topaz 11056 2D abinit,0.02
+J930,W7,homo_refine_new,completed,dedup 30A topaz 11056 2D refine,8.61
+J931,W7,reslog,completed,dedup 30A topaz 11056 2D reslog,0.0
+J932,W7,remove_duplicate_particles,completed,dedup 30A topaz 11056 MC rmdup,0.04
+J933,W7,homo_abinit,completed,dedup 30A topaz 11056 MC abinit K2,0.1
+J934,W7,hetero_refine,completed,dedup 30A topaz 11056 MC hetero K2,0.13
+J935,W7,homo_refine_new,completed,dedup 30A topaz 11056 MC refine class 0,8.65
+J936,W7,homo_refine_new,completed,dedup 30A topaz 11056 MC refine class 1,6.96
+J937,W7,remove_duplicate_particles,completed,dedup 30A partinet 11056 2D rmdup,0.03
+J938,W7,homo_abinit,completed,dedup 30A partinet 11056 2D abinit,0.05
+J939,W7,homo_refine_new,completed,dedup 30A partinet 11056 2D refine,8.66
+J940,W7,reslog,completed,dedup 30A partinet 11056 2D reslog,0.0
+J941,W7,remove_duplicate_particles,completed,dedup 30A partinet 11056 MC rmdup,0.05
+J942,W7,homo_abinit,completed,dedup 30A partinet 11056 MC abinit K2,0.14
+J943,W7,hetero_refine,completed,dedup 30A partinet 11056 MC hetero K2,0.16
+J944,W7,homo_refine_new,completed,dedup 30A partinet 11056 MC refine class 0,10.36
+J945,W7,homo_refine_new,completed,dedup 30A partinet 11056 MC refine class 1,8.65
+J946,W7,remove_duplicate_particles,completed,dedup 30A cryosegnet 11056 2D rmdup,0.02
+J947,W7,homo_abinit,completed,dedup 30A cryosegnet 11056 2D abinit,0.04
+J948,W7,homo_refine_new,completed,dedup 30A cryosegnet 11056 2D refine,10.31
+J949,W7,reslog,completed,dedup 30A cryosegnet 11056 2D reslog,0.0
+J950,W7,remove_duplicate_particles,completed,dedup 30A cryosegnet 11056 MC rmdup,0.03
+J951,W7,homo_abinit,completed,dedup 30A cryosegnet 11056 MC abinit K2,0.09
+J952,W7,hetero_refine,completed,dedup 30A cryosegnet 11056 MC hetero K2,0.12
+J953,W7,homo_refine_new,completed,dedup 30A cryosegnet 11056 MC refine class 0,8.62
+J954,W7,homo_refine_new,completed,dedup 30A cryosegnet 11056 MC refine class 1,8.64
+J955,W7,remove_duplicate_particles,completed,dedup 30A cryotransformer 11056 2D rmdup,0.02
+J956,W7,homo_abinit,completed,dedup 30A cryotransformer 11056 2D abinit,0.04
+J957,W7,homo_refine_new,completed,dedup 30A cryotransformer 11056 2D refine,8.64
+J958,W7,reslog,completed,dedup 30A cryotransformer 11056 2D reslog,0.0
+J959,W7,remove_duplicate_particles,completed,dedup 30A cryotransformer 11056 MC rmdup,0.05
+J960,W7,homo_abinit,completed,dedup 30A cryotransformer 11056 MC abinit K2,0.14
+J961,W7,hetero_refine,completed,dedup 30A cryotransformer 11056 MC hetero K2,0.16
+J962,W7,homo_refine_new,completed,dedup 30A cryotransformer 11056 MC refine class 0,8.65
+J963,W7,homo_refine_new,completed,dedup 30A cryotransformer 11056 MC refine class 1,10.35

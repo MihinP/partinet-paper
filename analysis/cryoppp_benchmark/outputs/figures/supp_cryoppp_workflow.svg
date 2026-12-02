@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="532.8pt" height="734.94pt" viewBox="0 0 532.8 734.94" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T21:37:02.155769</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 734.94 
+L 532.8 734.94 
+L 532.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 127.8 52.2 
+L 253.8 52.2 
+L 253.8 12.6 
+L 127.8 12.6 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #d4edda; stroke: #28a745; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 279 52.2 
+L 405 52.2 
+L 405 12.6 
+L 279 12.6 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 8.64 112.32 
+L 103.68 112.32 
+L 103.68 82.08 
+L 8.64 82.08 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #fff3cd; stroke: #ffc107; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 113.76 112.32 
+L 208.8 112.32 
+L 208.8 82.08 
+L 113.76 82.08 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #fddfff; stroke: #9700a3; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 218.88 112.32 
+L 313.92 112.32 
+L 313.92 82.08 
+L 218.88 82.08 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #c7fdfd; stroke: #125151; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 324 112.32 
+L 419.04 112.32 
+L 419.04 82.08 
+L 324 82.08 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e7f1fa; stroke: #6fa8dc; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 429.12 112.32 
+L 524.16 112.32 
+L 524.16 82.08 
+L 429.12 82.08 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #ececec; stroke: #555555; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 136.8 173.52 
+L 396 173.52 
+L 396 140.4 
+L 136.8 140.4 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 136.8 220.32 
+L 396 220.32 
+L 396 187.2 
+L 136.8 187.2 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 136.8 267.12 
+L 396 267.12 
+L 396 234 
+L 136.8 234 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 136.8 341.28 
+L 396 341.28 
+L 396 308.16 
+L 136.8 308.16 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 136.8 388.08 
+L 396 388.08 
+L 396 354.96 
+L 136.8 354.96 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 136.8 434.88 
+L 396 434.88 
+L 396 401.76 
+L 136.8 401.76 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 136.8 481.68 
+L 396 481.68 
+L 396 448.56 
+L 136.8 448.56 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #e3f2fd; stroke: #2196f3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 109.44 493.92 
+L 423.36 493.92 
+Q 432 493.92 432 485.28 
+L 432 288.72 
+Q 432 280.08 423.36 280.08 
+L 109.44 280.08 
+Q 100.8 280.08 100.8 288.72 
+L 100.8 485.28 
+Q 100.8 493.92 109.44 493.92 
+L 109.44 493.92 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #8a8a8a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 72 561.6 
+L 460.8 561.6 
+L 460.8 505.44 
+L 72 505.44 
+z
+" clip-path="url(#pd6ee4172b3)" style="fill: #d4edda; stroke: #28a745; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 342 52.2 
+L 342 66.24 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 56.16 66.24 
+L 476.64 66.24 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 56.16 112.32 
+L 56.16 129.6 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 161.28 112.32 
+L 161.28 129.6 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 266.4 112.32 
+L 266.4 129.6 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 371.52 112.32 
+L 371.52 129.6 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 476.64 112.32 
+L 476.64 129.6 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 56.16 129.6 
+L 476.64 129.6 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 30.6 582.3 
+L 502.2 582.3 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 30.6 599.94 
+L 502.2 599.94 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #333333; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 30.6 705.42 
+L 502.2 705.42 
+" clip-path="url(#pd6ee4172b3)" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #155724" x="190.8" y="29.244707" transform="rotate(-0 190.8 29.244707)">CryoPPP micrographs</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #155724" x="190.8" y="39.967158" transform="rotate(-0 190.8 39.967158)">7 EMPIAR datasets</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 257.76 32.4 
+Q 266.4 32.4 273.290785 32.4 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 269.790785 30.6 
+L 273.290785 32.4 
+L 269.790785 34.2 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="342" y="29.244707" transform="rotate(-0 342 29.244707)">Import Micrographs</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="342" y="39.954707" transform="rotate(-0 342 39.954707)">Patch CTF</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 56.16 66.24 
+Q 56.16 74.16 56.16 80.330785 
+" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 57.96 76.830785 
+L 56.16 80.330785 
+L 54.36 76.830785 
+z
+" style="fill: #c4c4c4; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #856404" x="56.16" y="99.529102" transform="rotate(-0 56.16 99.529102)">PartiNet</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 161.28 66.24 
+Q 161.28 74.16 161.28 80.330785 
+" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 163.08 76.830785 
+L 161.28 80.330785 
+L 159.48 76.830785 
+z
+" style="fill: #c4c4c4; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #9700a3" x="161.28" y="99.529102" transform="rotate(-0 161.28 99.529102)">Topaz</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 266.4 66.24 
+Q 266.4 74.16 266.4 80.330785 
+" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 76.830785 
+L 266.4 80.330785 
+L 264.6 76.830785 
+z
+" style="fill: #c4c4c4; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #125151" x="266.4" y="99.529102" transform="rotate(-0 266.4 99.529102)">crYOLO</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 371.52 66.24 
+Q 371.52 74.16 371.52 80.330785 
+" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 373.32 76.830785 
+L 371.52 80.330785 
+L 369.72 76.830785 
+z
+" style="fill: #c4c4c4; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #2f6a9e" x="371.52" y="99.32207" transform="rotate(-0 371.52 99.32207)">CryoTransformer</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 476.64 66.24 
+Q 476.64 74.16 476.64 80.330785 
+" style="fill: none; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 478.44 76.830785 
+L 476.64 80.330785 
+L 474.84 76.830785 
+z
+" style="fill: #c4c4c4; stroke-dasharray: 4.8,3.2; stroke-dashoffset: 0; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #444444" x="476.64" y="99.522686" transform="rotate(-0 476.64 99.522686)">CryoSegNet</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="153.804707" transform="rotate(-0 266.4 153.804707)">Import Particles</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="164.527158" transform="rotate(-0 266.4 164.527158)">coordinates from each picker (pretrained models)</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 266.4 129.6 
+Q 266.4 135 266.4 138.650785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 135.150785 
+L 266.4 138.650785 
+L 264.6 135.150785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="200.604707" transform="rotate(-0 266.4 200.604707)">Remove Duplicates</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="211.941167" transform="rotate(-0 266.4 211.941167)">min. separation = 30–90 Å (per dataset, table)</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 266.4 173.52 
+Q 266.4 180.36 266.4 185.450785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 181.950785 
+L 266.4 185.450785 
+L 264.6 181.950785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="247.404707" transform="rotate(-0 266.4 247.404707)">Extract From Micrographs</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="258.127158" transform="rotate(-0 266.4 258.127158)">unbinned, box = 160–512 px (per dataset, table)</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 266.4 220.32 
+Q 266.4 227.16 266.4 232.250785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 228.750785 
+L 266.4 232.250785 
+L 264.6 228.750785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="321.564707" transform="rotate(-0 266.4 321.564707)">Ab Initio</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="332.287158" transform="rotate(-0 266.4 332.287158)">no. of classes = 2</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="368.364707" transform="rotate(-0 266.4 368.364707)">Heterogeneous Refinement</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="379.087158" transform="rotate(-0 266.4 379.087158)">no. of classes = 2</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="415.164707" transform="rotate(-0 266.4 415.164707)">Homogeneous Refinement</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="425.887158" transform="rotate(-0 266.4 425.887158)">each class, symmetry = C1</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="461.964707" transform="rotate(-0 266.4 461.964707)">Select the class containing the target</text>
+   </g>
+   <g id="text_23">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #164ea5" x="266.4" y="472.687158" transform="rotate(-0 266.4 472.687158)">visual inspection</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 266.4 267.12 
+Q 266.4 287.64 266.4 306.410785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 302.910785 
+L 266.4 306.410785 
+L 264.6 302.910785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 266.4 341.28 
+Q 266.4 348.12 266.4 353.210785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 349.710785 
+L 266.4 353.210785 
+L 264.6 349.710785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 266.4 388.08 
+Q 266.4 394.92 266.4 400.010785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 396.510785 
+L 266.4 400.010785 
+L 264.6 396.510785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 266.4 434.88 
+Q 266.4 441.72 266.4 446.810785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 443.310785 
+L 266.4 446.810785 
+L 264.6 443.310785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <g id="patch_31">
+     <path d="M 111.732 285.768059 
+L 307.5705 285.768059 
+L 307.5705 274.391941 
+L 111.732 274.391941 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="113.76" y="282.098555" transform="rotate(-0 113.76 282.098555)">× 3 independent replicates (different random seeds)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #155724" x="266.4" y="525.510313" transform="rotate(-0 266.4 525.510313)">Evaluation of each map (reported as mean ± SD, n = 3)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #155724" x="266.4" y="535.602031" transform="rotate(-0 266.4 535.602031)">GS-FSC (0.143) · ResLog (B-factor, resolution at 10,000 particles)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #155724" x="266.4" y="545.682031" transform="rotate(-0 266.4 545.682031)">rigid fit to the EMDB map → map-model FSC (mtriage) and CC (map_model_cc) vs PDB model</text>
+   </g>
+   <g id="patch_32">
+    <path d="M 266.4 481.68 
+Q 266.4 493.56 266.4 503.690785 
+" style="fill: none; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 268.2 500.190785 
+L 266.4 503.690785 
+L 264.6 500.190785 
+z
+" style="fill: #c4c4c4; stroke: #c4c4c4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="593.755039" transform="rotate(-0 52.92 593.755039)">EMPIAR</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="593.755039" transform="rotate(-0 113.04 593.755039)">Sample</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="593.749764" transform="rotate(-0 178.92 593.749764)">Micrographs</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="594.324275" transform="rotate(-0 230.76 594.324275)">Pixel (Å)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="593.755039" transform="rotate(-0 276.84 593.755039)">Box (px)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="594.324275" transform="rotate(-0 320.76 594.324275)">Box (Å)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="594.324275" transform="rotate(-0 373.32 594.324275)">Min. sep. (Å)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="593.755039" transform="rotate(-0 435.24 593.755039)">EMDB</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="593.755039" transform="rotate(-0 484.2 593.755039)">PDB</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="609.955039" transform="rotate(-0 52.92 609.955039)">10017</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="609.955039" transform="rotate(-0 113.04 609.955039)">β-galactosidase</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="609.955039" transform="rotate(-0 178.92 609.955039)">84</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="609.955039" transform="rotate(-0 230.76 609.955039)">1.77</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="609.955039" transform="rotate(-0 276.84 609.955039)">192</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="609.955039" transform="rotate(-0 320.76 609.955039)">340</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="609.955039" transform="rotate(-0 373.32 609.955039)">45</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="609.955039" transform="rotate(-0 435.24 609.955039)">EMD-2824</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="609.955039" transform="rotate(-0 484.2 609.955039)">6CVM</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="624.715039" transform="rotate(-0 52.92 624.715039)">10081</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="624.715039" transform="rotate(-0 113.04 624.715039)">HCN1</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="624.715039" transform="rotate(-0 178.92 624.715039)">300</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="624.715039" transform="rotate(-0 230.76 624.715039)">1.3</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="624.715039" transform="rotate(-0 276.84 624.715039)">160</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="624.715039" transform="rotate(-0 320.76 624.715039)">208</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="624.715039" transform="rotate(-0 373.32 624.715039)">50</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="624.715039" transform="rotate(-0 435.24 624.715039)">EMD-8511</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="624.715039" transform="rotate(-0 484.2 624.715039)">5U6O</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="639.475039" transform="rotate(-0 52.92 639.475039)">10093</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="639.475039" transform="rotate(-0 113.04 639.475039)">NOMPC</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="639.475039" transform="rotate(-0 178.92 639.475039)">295</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="639.475039" transform="rotate(-0 230.76 639.475039)">1.2156</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="639.475039" transform="rotate(-0 276.84 639.475039)">400</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="639.475039" transform="rotate(-0 320.76 639.475039)">486</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="639.475039" transform="rotate(-0 373.32 639.475039)">90</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="639.475039" transform="rotate(-0 435.24 639.475039)">EMD-8702</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="639.475039" transform="rotate(-0 484.2 639.475039)">5VKQ</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="654.235039" transform="rotate(-0 52.92 654.235039)">10345</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="654.235039" transform="rotate(-0 113.04 654.235039)">Integrin αvβ8</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="654.235039" transform="rotate(-0 178.92 654.235039)">295</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="654.235039" transform="rotate(-0 230.76 654.235039)">1.345</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="654.235039" transform="rotate(-0 276.84 654.235039)">224</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="654.235039" transform="rotate(-0 320.76 654.235039)">301</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="654.235039" transform="rotate(-0 373.32 654.235039)">30</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="654.235039" transform="rotate(-0 435.24 654.235039)">EMD-20795</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="654.235039" transform="rotate(-0 484.2 654.235039)">6UJB</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="668.995039" transform="rotate(-0 52.92 668.995039)">10389</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="668.995039" transform="rotate(-0 113.04 668.995039)">Urease</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="668.995039" transform="rotate(-0 178.92 668.995039)">300</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="668.995039" transform="rotate(-0 230.76 668.995039)">0.64</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="668.995039" transform="rotate(-0 276.84 668.995039)">512</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="668.995039" transform="rotate(-0 320.76 668.995039)">328</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="668.995039" transform="rotate(-0 373.32 668.995039)">80</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="668.995039" transform="rotate(-0 435.24 668.995039)">EMD-10835</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="668.995039" transform="rotate(-0 484.2 668.995039)">6YL3</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="683.755039" transform="rotate(-0 52.92 683.755039)">10532</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="683.755039" transform="rotate(-0 113.04 683.755039)">Influenza HA</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="683.755039" transform="rotate(-0 178.92 683.755039)">300</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="683.755039" transform="rotate(-0 230.76 683.755039)">1.03</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="683.755039" transform="rotate(-0 276.84 683.755039)">256</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="683.755039" transform="rotate(-0 320.76 683.755039)">264</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="683.755039" transform="rotate(-0 373.32 683.755039)">35</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="683.755039" transform="rotate(-0 435.24 683.755039)">EMD-21954</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="683.755039" transform="rotate(-0 484.2 683.755039)">6WXB</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="52.92" y="698.515039" transform="rotate(-0 52.92 698.515039)">11056</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="113.04" y="698.515039" transform="rotate(-0 113.04 698.515039)">NTCP</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="178.92" y="698.515039" transform="rotate(-0 178.92 698.515039)">305</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="230.76" y="698.515039" transform="rotate(-0 230.76 698.515039)">0.83</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="276.84" y="698.515039" transform="rotate(-0 276.84 698.515039)">300</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="320.76" y="698.515039" transform="rotate(-0 320.76 698.515039)">249</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="373.32" y="698.515039" transform="rotate(-0 373.32 698.515039)">30</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="435.24" y="698.515039" transform="rotate(-0 435.24 698.515039)">EMD-31837</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #333333" x="484.2" y="698.515039" transform="rotate(-0 484.2 698.515039)">7VAD</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #555555" x="30.6" y="717.42498" transform="rotate(-0 30.6 717.42498)">10389: two micrograph sets (A, B) imported and processed together.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd6ee4172b3">
+   <rect x="0" y="0" width="532.8" height="734.94"/>
+  </clipPath>
+ </defs>
+</svg>

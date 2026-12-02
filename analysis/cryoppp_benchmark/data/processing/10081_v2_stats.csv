@@ -1,0 +1,7 @@
+dataset,picker,n_replicates,gsfsc_mean_A,gsfsc_sd_A,particles_mean,particles_sd
+10081,partinet,0,,,,
+10081,cryolo,3,6.391,0.423,32151,9527
+10081,topaz,3,8.259,0.142,22235,15459
+10081,cryosegnet,3,6.468,0.104,39134,687
+10081,cryotransformer,3,7.944,0.574,40783,22569
+10081,partinet_v2,3,6.057,0.159,48522,2473

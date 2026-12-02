@@ -1,0 +1,80 @@
+{
+ "picker": "PartiNet",
+ "model": "/vast/scratch/users/perera.m/v2_revisions_partinet/aldolase/modelbuilding/models/PartiNet/PartiNet.cif",
+ "map": "/vast/scratch/users/perera.m/v2_revisions_partinet/aldolase/modelbuilding/maps/PartiNet.mrc",
+ "n_raw_fragments": 4,
+ "raw_fragment_lengths": {
+  "Aa": 340,
+  "Ab": 331,
+  "Ac": 339,
+  "Ad": 328
+ },
+ "fragment_assignment": {
+  "Aa": "A",
+  "Ab": "B",
+  "Ac": "D",
+  "Ad": "C"
+ },
+ "fragment_median_dist": {
+  "Aa": 0.3095289106294229,
+  "Ab": 0.3250359332197057,
+  "Ac": 0.4707879095938068,
+  "Ad": 0.38512461994950054
+ },
+ "n_residue_clashes": 0,
+ "n_residues_merged": 1338,
+ "chain_register": {
+  "A": {
+   "offset": -1,
+   "n_paired": 339,
+   "name_identity": 0.9971
+  },
+  "B": {
+   "offset": -1,
+   "n_paired": 331,
+   "name_identity": 0.997
+  },
+  "C": {
+   "offset": -1,
+   "n_paired": 327,
+   "name_identity": 0.9969
+  },
+  "D": {
+   "offset": -1,
+   "n_paired": 338,
+   "name_identity": 0.997
+  }
+ },
+ "chain_rmsd": {
+  "A": {
+   "pruned": 0.3969312162167694,
+   "all": 0.5702899037105265,
+   "n_pruned": 335,
+   "n_all": 339
+  },
+  "B": {
+   "pruned": 0.3964555225573656,
+   "all": 0.48594617523517336,
+   "n_pruned": 329,
+   "n_all": 331
+  },
+  "C": {
+   "pruned": 0.4066660639452935,
+   "all": 0.776414696105931,
+   "n_pruned": 324,
+   "n_all": 327
+  },
+  "D": {
+   "pruned": 0.4107556442907579,
+   "all": 0.8195023077129979,
+   "n_pruned": 334,
+   "n_all": 338
+  }
+ },
+ "tetramer_rmsd": {
+  "all": 0.7008119491328889,
+  "pruned": 0.4396704130788316,
+  "n_all": 1335,
+  "n_pruned": 1322
+ }
+}

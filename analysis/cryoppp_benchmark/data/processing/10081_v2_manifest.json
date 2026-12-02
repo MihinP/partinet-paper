@@ -1,0 +1,210 @@
+{
+  "dataset": "10081",
+  "workspace": "W9",
+  "min_dist_A": 50,
+  "box_px": 160,
+  "pickers": {
+    "partinet": {
+      "source": [
+        "J1039"
+      ],
+      "source_type": "import_particles",
+      "star": [
+        "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/partinet_star_files/conf_0.1/10081.star"
+      ],
+      "flip_y": true,
+      "rmdup": "J1040",
+      "extract": [
+        "J1041"
+      ],
+      "replicates": {
+        "r1": {
+          "abinit": "J1042",
+          "hetero": "J1043",
+          "refine_class0": "J1044",
+          "refine_class1": "J1045"
+        },
+        "r2": {
+          "abinit": "J1046",
+          "hetero": "J1047",
+          "refine_class0": "J1048",
+          "refine_class1": "J1049"
+        },
+        "r3": {
+          "abinit": "J1050",
+          "hetero": "J1051",
+          "refine_class0": "J1052",
+          "refine_class1": "J1053"
+        }
+      }
+    },
+    "cryolo": {
+      "source": [
+        "J1054"
+      ],
+      "source_type": "import_particles",
+      "star": [
+        "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/crYOLO_pretrained/10081/boxfiles/CRYOSPARC/cryosparc.star"
+      ],
+      "flip_y": true,
+      "rmdup": "J1055",
+      "extract": [
+        "J1056"
+      ],
+      "replicates": {
+        "r1": {
+          "abinit": "J1057",
+          "hetero": "J1058",
+          "refine_class0": "J1059",
+          "refine_class1": "J1060"
+        },
+        "r2": {
+          "abinit": "J1061",
+          "hetero": "J1062",
+          "refine_class0": "J1063",
+          "refine_class1": "J1064"
+        },
+        "r3": {
+          "abinit": "J1065",
+          "hetero": "J1066",
+          "refine_class0": "J1067",
+          "refine_class1": "J1068"
+        }
+      }
+    },
+    "topaz": {
+      "source": [
+        "J1069"
+      ],
+      "source_type": "topaz_extract",
+      "star": [],
+      "flip_y": true,
+      "rmdup": "J1070",
+      "extract": [
+        "J1071"
+      ],
+      "replicates": {
+        "r1": {
+          "abinit": "J1072",
+          "hetero": "J1073",
+          "refine_class0": "J1074",
+          "refine_class1": "J1075"
+        },
+        "r2": {
+          "abinit": "J1076",
+          "hetero": "J1077",
+          "refine_class0": "J1078",
+          "refine_class1": "J1079"
+        },
+        "r3": {
+          "abinit": "J1080",
+          "hetero": "J1081",
+          "refine_class0": "J1082",
+          "refine_class1": "J1083"
+        }
+      }
+    },
+    "cryosegnet": {
+      "source": [
+        "J1084"
+      ],
+      "source_type": "import_particles",
+      "star": [
+        "/vast/scratch/users/perera.m/v2_revisions_partinet/cryoppp_ablation/picks/cryosegnet/10081/star_files/10081.star"
+      ],
+      "flip_y": false,
+      "rmdup": "J1085",
+      "extract": [
+        "J1086"
+      ],
+      "replicates": {
+        "r1": {
+          "abinit": "J1087",
+          "hetero": "J1088",
+          "refine_class0": "J1089",
+          "refine_class1": "J1090"
+        },
+        "r2": {
+          "abinit": "J1091",
+          "hetero": "J1092",
+          "refine_class0": "J1093",
+          "refine_class1": "J1094"
+        },
+        "r3": {
+          "abinit": "J1095",
+          "hetero": "J1096",
+          "refine_class0": "J1097",
+          "refine_class1": "J1098"
+        }
+      }
+    },
+    "cryotransformer": {
+      "source": [
+        "J1099"
+      ],
+      "source_type": "import_particles",
+      "star": [
+        "/vast/scratch/users/perera.m/v2_revisions_partinet/cryoppp_ablation/picks/cryotransformer/10081/10081.star"
+      ],
+      "flip_y": false,
+      "rmdup": "J1100",
+      "extract": [
+        "J1101"
+      ],
+      "replicates": {
+        "r1": {
+          "abinit": "J1102",
+          "hetero": "J1103",
+          "refine_class0": "J1104",
+          "refine_class1": "J1105"
+        },
+        "r2": {
+          "abinit": "J1106",
+          "hetero": "J1107",
+          "refine_class0": "J1108",
+          "refine_class1": "J1109"
+        },
+        "r3": {
+          "abinit": "J1110",
+          "hetero": "J1111",
+          "refine_class0": "J1112",
+          "refine_class1": "J1113"
+        }
+      }
+    },
+    "partinet_v2": {
+      "source": [
+        "J1516"
+      ],
+      "source_type": "import_particles",
+      "star": [
+        "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/partinet_star_files_v2/conf_0.1/10081.star"
+      ],
+      "flip_y": false,
+      "rmdup": "J1517",
+      "extract": [
+        "J1518"
+      ],
+      "replicates": {
+        "r1": {
+          "abinit": "J1519",
+          "hetero": "J1520",
+          "refine_class0": "J1521",
+          "refine_class1": "J1522"
+        },
+        "r2": {
+          "abinit": "J1523",
+          "hetero": "J1524",
+          "refine_class0": "J1525",
+          "refine_class1": "J1526"
+        },
+        "r3": {
+          "abinit": "J1527",
+          "hetero": "J1528",
+          "refine_class0": "J1529",
+          "refine_class1": "J1530"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+ "colors": {
+  "CryoTransformer": "#6FA8DC",
+  "CryoSegNet": "#555555",
+  "ref": "#0E7175"
+ },
+ "aldolase": {
+  "ref": "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J571/J571_008_volume_map_sharp.mrc",
+  "ref_level": 6,
+  "pose": {
+   "turn": []
+  },
+  "ref_band": "final",
+  "maps": [
+   [
+    "CryoTransformer",
+    "abinit",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J600/J600_class_00_final_volume.mrc",
+    "ev"
+   ],
+   [
+    "CryoTransformer",
+    "abinit",
+    1,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J600/J600_class_01_final_volume.mrc",
+    "ev"
+   ],
+   [
+    "CryoTransformer",
+    "abinit",
+    2,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J600/J600_class_02_final_volume.mrc",
+    "ev"
+   ],
+   [
+    "CryoTransformer",
+    "homo",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J601/J601_008_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoTransformer",
+    "final",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J602/J602_010_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoSegNet",
+    "abinit",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J592/J592_class_00_final_volume.mrc",
+    "ev"
+   ],
+   [
+    "CryoSegNet",
+    "abinit",
+    1,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J592/J592_class_01_final_volume.mrc",
+    "ev"
+   ],
+   [
+    "CryoSegNet",
+    "abinit",
+    2,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J592/J592_class_02_final_volume.mrc",
+    "ev"
+   ],
+   [
+    "CryoSegNet",
+    "homo",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J593/J593_008_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoSegNet",
+    "final",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-empiar-10215/J594/J594_009_volume_map_sharp.mrc",
+    6
+   ]
+  ]
+ },
+ "tcda1": {
+  "ref": "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J484/J484_003_volume_map_sharp.mrc",
+  "ref_level": 6,
+  "pose": {
+   "turn": [
+    [
+     "x",
+     -90
+    ]
+   ]
+  },
+  "ref_band": "final",
+  "maps": [
+   [
+    "CryoTransformer",
+    "hetero",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J543/J543_class_00_00042_volume.mrc",
+    "ev:2"
+   ],
+   [
+    "CryoTransformer",
+    "hetero",
+    1,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J543/J543_class_01_00042_volume.mrc",
+    "ev:2"
+   ],
+   [
+    "CryoTransformer",
+    "final",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J564/J564_003_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoSegNet",
+    "hetero",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J541/J541_class_00_00042_volume.mrc",
+    "ev:2"
+   ],
+   [
+    "CryoSegNet",
+    "hetero",
+    1,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J541/J541_class_01_00042_volume.mrc",
+    "ev:2"
+   ],
+   [
+    "CryoSegNet",
+    "final",
+    0,
+    "/vast/cryoem/cryoem_scratch/lab_shakeel/perera.m/CS-EMPIAR10089/CS-empiar-10089-tcda1-cryolo/J549/J549_004_volume_map_sharp.mrc",
+    6
+   ]
+  ]
+ },
+ "morc2": {
+  "ref": "/vast/scratch/users/perera.m/v2_revisions_partinet/hf_aux_maps/MORC2/crYOLO/J142_003_volume_map_sharp.mrc",
+  "ref_level": 6,
+  "pose": {
+   "orient_json": "/vast/scratch/users/perera.m/v2_revisions_partinet/workflows/v2/renders/orient_morc2.json"
+  },
+  "ref_band": "final",
+  "maps": [
+   [
+    "CryoTransformer",
+    "abinit",
+    0,
+    "/vast/scratch/users/perera.m/v2_revisions_partinet/MORC2/CS-20231006-morc2-h3k9me3/J319/J319_class_00_final_volume.mrc",
+    "ev:2"
+   ],
+   [
+    "CryoTransformer",
+    "homo",
+    0,
+    "/vast/scratch/users/perera.m/v2_revisions_partinet/MORC2/CS-20231006-morc2-h3k9me3/J320/J320_010_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoTransformer",
+    "final",
+    0,
+    "/vast/scratch/users/perera.m/v2_revisions_partinet/MORC2/CS-20231006-morc2-h3k9me3/J320/J320_010_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoSegNet",
+    "abinit",
+    0,
+    "/vast/scratch/users/perera.m/v2_revisions_partinet/MORC2/CS-20231006-morc2-h3k9me3/J279/J279_class_00_final_volume.mrc",
+    "ev:2"
+   ],
+   [
+    "CryoSegNet",
+    "homo",
+    0,
+    "/vast/scratch/users/perera.m/v2_revisions_partinet/MORC2/CS-20231006-morc2-h3k9me3/J280/J280_010_volume_map_sharp.mrc",
+    6
+   ],
+   [
+    "CryoSegNet",
+    "final",
+    0,
+    "/vast/scratch/users/perera.m/v2_revisions_partinet/MORC2/CS-20231006-morc2-h3k9me3/J283/J283_009_volume_map_sharp.mrc",
+    6
+   ]
+  ]
+ }
+}

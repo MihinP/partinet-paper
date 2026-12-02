@@ -1,0 +1,6 @@
+"model","n_modelled","mean_confidence","n_rmsd","median_rmsd","mean_rmsd","n_qscore","mean_qscore"
+"Topaz",161,92.2,88,0.514,6.096,6,0.629
+"PartiNet",340,99.685,339,0.307,0.384,340,0.733
+"CryoTransformer",341,99.488,340,0.297,0.364,341,0.734
+"CryoSegNet",324,98.657,324,0.442,0.584,324,0.663
+"crYOLO",343,98.64,335,0.394,0.457,335,0.665

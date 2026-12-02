@@ -1,0 +1,80 @@
+{
+ "picker": "CryoSegNet",
+ "model": "/vast/scratch/users/perera.m/v2_revisions_partinet/aldolase/modelbuilding/models/CryoSegNet/CryoSegNet.cif",
+ "map": "/vast/scratch/users/perera.m/v2_revisions_partinet/aldolase/modelbuilding/maps/CryoSegNet.mrc",
+ "n_raw_fragments": 4,
+ "raw_fragment_lengths": {
+  "Aa": 324,
+  "Ab": 314,
+  "Ac": 306,
+  "Ad": 309
+ },
+ "fragment_assignment": {
+  "Aa": "A",
+  "Ab": "C",
+  "Ac": "D",
+  "Ad": "B"
+ },
+ "fragment_median_dist": {
+  "Aa": 0.4382227854121336,
+  "Ab": 0.6484350865939152,
+  "Ac": 0.6486464471653316,
+  "Ad": 0.5584862690310936
+ },
+ "n_residue_clashes": 0,
+ "n_residues_merged": 1253,
+ "chain_register": {
+  "A": {
+   "offset": -1,
+   "n_paired": 324,
+   "name_identity": 0.9969
+  },
+  "B": {
+   "offset": -1,
+   "n_paired": 309,
+   "name_identity": 0.9968
+  },
+  "C": {
+   "offset": -1,
+   "n_paired": 313,
+   "name_identity": 0.9968
+  },
+  "D": {
+   "offset": -1,
+   "n_paired": 306,
+   "name_identity": 0.9967
+  }
+ },
+ "chain_rmsd": {
+  "A": {
+   "pruned": 0.5639938998425291,
+   "all": 0.9080289607917293,
+   "n_pruned": 316,
+   "n_all": 324
+  },
+  "B": {
+   "pruned": 0.5486409348614117,
+   "all": 0.9658781393973482,
+   "n_pruned": 297,
+   "n_all": 309
+  },
+  "C": {
+   "pruned": 0.5612229330669372,
+   "all": 0.9050580359702765,
+   "n_pruned": 304,
+   "n_all": 313
+  },
+  "D": {
+   "pruned": 0.534883070026769,
+   "all": 0.9138921383724319,
+   "n_pruned": 296,
+   "n_all": 306
+  }
+ },
+ "tetramer_rmsd": {
+  "all": 0.9639899697076778,
+  "pruned": 0.6270958061633131,
+  "n_all": 1252,
+  "n_pruned": 1213
+ }
+}
