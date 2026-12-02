@@ -83,11 +83,6 @@ cd analysis/fsc_and_particles
 Rscript scripts/tcda1_fsc.R          # writes outputs/tcda1_fsc.pdf and .png
 ```
 
-R packages used: `readr`, `dplyr`, `tidyr`, `ggplot2`, `showtext`, `paletteer`, `ggsci`, `viridis`, `patchwork`, `scales`, `tidyverse`; the Ankyrin-1 box-size plot also uses `ggExtra`, `cowplot`, `ggdensity` and `ggtext`. `showtext` downloads the Roboto font from Google Fonts on first use.
-
-Scripts carried over unchanged from the first version (picking speed, Ankyrin-1, MlaCD, SPR) draw to the active graphics device instead of saving files. Run them in RStudio, or wrap them in `pdf(...)`/`dev.off()`.
-
-The revision analyses (`compute_and_routing`, `denoiser_grid`, `cryoppp_benchmark`, `backbone_selection`, `model_building/scripts/hpc`, `workflow_figures`) ran on the WEHI HPC. Their Python, shell and Slurm scripts are included as they were run, including one-off checks and fixes. They use absolute cluster paths, Slurm, CryoSPARC (with `CRYOSPARC_LICENSE_ID` set) or ChimeraX, so they document the analysis rather than run elsewhere as they are. Each analysis README lists which script makes which figure. The exception is `router_paths`, whose script reads and writes inside its folder.
 
 ## Data availability
 
@@ -99,11 +94,3 @@ The revision analyses (`compute_and_routing`, `denoiser_grid`, `cryoppp_benchmar
 | Hugging Face | doi:[10.57967/hf/7618](https://doi.org/10.57967/hf/7618) | All other maps (full and half maps, masks, FSC XML) |
 
 Public datasets analysed: CryoPPP (EMPIAR-10017, 10081, 10093, 10345, 10389, 10532, 11056), EMPIAR-10089 (TcdA1), EMPIAR-10215 (aldolase), EMPIAR-10676 (compute and routing benchmarks), EMPIAR-11043 (Ankyrin-1/Band 3) and EMPIAR-12531 (MlaCD).
-
-## Known limitations
-
-- **Fig 5c input not included.** The per-pick box-size and confidence table for EMPIAR-11043 (`yolo_box_data_box.csv`, 2.1 GB) is too large for GitHub. `analysis/ankyrin1/scripts/ankyrin_box_confidence.R` expects it at `analysis/ankyrin1/data/yolo_box_data_box.csv`.
-- **Mixed model-building methods.** In SF15, SF17, SF20 and the model-building table, CryoSegNet, CryoTransformer and the re-processed aldolase PartiNet map were scored with the revision pipeline (Cα deviation). The other entries use the first-version ChimeraX per-residue RMSD. See `analysis/model_building/README.md`.
-- **Pick scores in Fig 2e.** Pick scores computed before 2026-11-16 had the reference y-axis flipped. Fig 2f uses corrected scores. In Fig 2e only the PartiNet + PartiNet-denoise point is corrected; the other points are still the earlier values. See `analysis/compute_and_routing/README.md`.
-- **Backbone test set.** The 18jam15a test dataset is excluded from SF4 and ST3 for every configuration, because its labels are suspect.
-- **HPC scripts depend on the cluster.** The revision scripts are included but read and write absolute paths on the WEHI HPC; the CryoSPARC projects, ModelAngelo builds and maps they use are not in this repository.
